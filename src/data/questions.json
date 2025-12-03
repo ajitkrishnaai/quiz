@@ -1,0 +1,3212 @@
+{
+  "metadata": {
+    "course": "Living Earth: Biology, Ecology, Earth Systems",
+    "grade": 9,
+    "district": "Mount Diablo USD",
+    "standard": "California NGSS",
+    "totalQuestions": 200,
+    "generatedDate": "2025-12-03"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Food Webs",
+      "difficulty": "easy",
+      "question": "In a food web, which organism would be classified as a producer?",
+      "choices": {
+        "A": "Rabbit",
+        "B": "Hawk",
+        "C": "Grass",
+        "D": "Mushroom"
+      },
+      "correctAnswer": "C",
+      "explanation": "Producers are organisms that make their own food through photosynthesis. Grass is a plant that converts sunlight into energy, making it a producer. Rabbits and hawks are consumers, and mushrooms are decomposers."
+    },
+    {
+      "id": 2,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Energy Flow",
+      "difficulty": "easy",
+      "question": "What is the original source of energy for most ecosystems on Earth?",
+      "choices": {
+        "A": "Water",
+        "B": "The Sun",
+        "C": "Soil nutrients",
+        "D": "Carbon dioxide"
+      },
+      "correctAnswer": "B",
+      "explanation": "The Sun provides the energy that powers most ecosystems. Plants capture sunlight through photosynthesis and convert it into chemical energy, which then flows through the food web."
+    },
+    {
+      "id": 3,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Food Webs",
+      "difficulty": "medium",
+      "question": "In a food chain: Grass → Grasshopper → Frog → Snake → Hawk, which organism is the tertiary consumer?",
+      "choices": {
+        "A": "Grasshopper",
+        "B": "Frog",
+        "C": "Snake",
+        "D": "Hawk"
+      },
+      "correctAnswer": "C",
+      "explanation": "The tertiary (third-level) consumer is the snake. Grass is the producer, grasshopper is the primary consumer, frog is the secondary consumer, snake is the tertiary consumer, and hawk is the quaternary consumer."
+    },
+    {
+      "id": 4,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Energy Flow",
+      "difficulty": "medium",
+      "question": "According to the 10% rule, if a producer stores 10,000 calories of energy, approximately how much energy is available to a secondary consumer?",
+      "choices": {
+        "A": "1,000 calories",
+        "B": "100 calories",
+        "C": "10 calories",
+        "D": "1 calorie"
+      },
+      "correctAnswer": "B",
+      "explanation": "The 10% rule states that only about 10% of energy is transferred between trophic levels. From producer (10,000) to primary consumer (1,000) to secondary consumer (100 calories)."
+    },
+    {
+      "id": 5,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Food Webs",
+      "difficulty": "easy",
+      "question": "Which organism in a food web breaks down dead organic matter and returns nutrients to the soil?",
+      "choices": {
+        "A": "Producer",
+        "B": "Primary consumer",
+        "C": "Decomposer",
+        "D": "Apex predator"
+      },
+      "correctAnswer": "C",
+      "explanation": "Decomposers like bacteria and fungi break down dead organisms and waste, recycling nutrients back into the ecosystem for producers to use."
+    },
+    {
+      "id": 6,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Energy Flow",
+      "difficulty": "hard",
+      "question": "Why are there typically fewer organisms at higher trophic levels in an energy pyramid?",
+      "choices": {
+        "A": "Higher-level consumers are naturally rarer",
+        "B": "Less energy is available to support organisms at higher levels",
+        "C": "Predators eat more than prey animals",
+        "D": "Higher-level organisms require less food"
+      },
+      "correctAnswer": "B",
+      "explanation": "Since only about 10% of energy transfers between trophic levels, there is progressively less energy available to support organisms at higher levels, limiting their population size."
+    },
+    {
+      "id": 7,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Food Webs",
+      "difficulty": "medium",
+      "question": "What would most likely happen if all the decomposers were removed from an ecosystem?",
+      "choices": {
+        "A": "Plants would grow faster",
+        "B": "Nutrients would not be recycled and plants would eventually die",
+        "C": "Herbivores would become carnivores",
+        "D": "The ecosystem would not change"
+      },
+      "correctAnswer": "B",
+      "explanation": "Without decomposers, dead organisms would accumulate and nutrients would remain locked in dead matter. Plants would eventually run out of available nutrients in the soil."
+    },
+    {
+      "id": 8,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Energy Flow",
+      "difficulty": "hard",
+      "question": "A scientist finds that a grassland ecosystem has 500,000 kg of producers. Based on the 10% rule, what is the maximum expected biomass of secondary consumers?",
+      "choices": {
+        "A": "50,000 kg",
+        "B": "5,000 kg",
+        "C": "500 kg",
+        "D": "50 kg"
+      },
+      "correctAnswer": "B",
+      "explanation": "Using the 10% rule: Producers (500,000 kg) → Primary consumers (50,000 kg) → Secondary consumers (5,000 kg). Only 10% of biomass transfers between each level."
+    },
+    {
+      "id": 9,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Carbon Cycle",
+      "difficulty": "easy",
+      "question": "Which process removes carbon dioxide from the atmosphere?",
+      "choices": {
+        "A": "Cellular respiration",
+        "B": "Photosynthesis",
+        "C": "Decomposition",
+        "D": "Combustion"
+      },
+      "correctAnswer": "B",
+      "explanation": "Photosynthesis is the process by which plants absorb CO2 from the atmosphere and use it to make glucose. Respiration, decomposition, and combustion all release CO2."
+    },
+    {
+      "id": 10,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Nitrogen Cycle",
+      "difficulty": "medium",
+      "question": "Which organisms are responsible for converting atmospheric nitrogen (N2) into forms plants can use?",
+      "choices": {
+        "A": "All green plants",
+        "B": "Nitrogen-fixing bacteria",
+        "C": "Animals that eat plants",
+        "D": "Fungi in the soil"
+      },
+      "correctAnswer": "B",
+      "explanation": "Nitrogen-fixing bacteria (like Rhizobium in legume root nodules) convert atmospheric N2 into ammonia and nitrates that plants can absorb through their roots."
+    },
+    {
+      "id": 11,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Water Cycle",
+      "difficulty": "easy",
+      "question": "What is the process called when water vapor in the atmosphere cools and forms clouds?",
+      "choices": {
+        "A": "Evaporation",
+        "B": "Precipitation",
+        "C": "Condensation",
+        "D": "Transpiration"
+      },
+      "correctAnswer": "C",
+      "explanation": "Condensation occurs when water vapor cools and changes from a gas back to liquid droplets, forming clouds. Evaporation is the opposite process."
+    },
+    {
+      "id": 12,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Carbon Cycle",
+      "difficulty": "medium",
+      "question": "Where is the largest reservoir of carbon on Earth?",
+      "choices": {
+        "A": "The atmosphere",
+        "B": "Living organisms",
+        "C": "Oceans and sedimentary rocks",
+        "D": "Fossil fuels"
+      },
+      "correctAnswer": "C",
+      "explanation": "The vast majority of Earth's carbon is stored in oceans (dissolved) and sedimentary rocks (limestone, etc.). The atmosphere contains only a small fraction of total carbon."
+    },
+    {
+      "id": 13,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Nutrient Cycling",
+      "difficulty": "hard",
+      "question": "How does the cycling of matter differ from the flow of energy in an ecosystem?",
+      "choices": {
+        "A": "Matter flows in one direction while energy cycles",
+        "B": "Energy flows in one direction while matter cycles",
+        "C": "Both matter and energy flow in one direction",
+        "D": "Both matter and energy cycle continuously"
+      },
+      "correctAnswer": "B",
+      "explanation": "Energy flows one way through ecosystems (entering as sunlight and exiting as heat), while matter (nutrients like carbon and nitrogen) cycles continuously through the ecosystem."
+    },
+    {
+      "id": 14,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Water Cycle",
+      "difficulty": "easy",
+      "question": "What is transpiration?",
+      "choices": {
+        "A": "Water evaporating from oceans",
+        "B": "Rain falling from clouds",
+        "C": "Water released by plants through their leaves",
+        "D": "Water soaking into the ground"
+      },
+      "correctAnswer": "C",
+      "explanation": "Transpiration is the process where water moves through plants and evaporates from leaf surfaces, returning water vapor to the atmosphere."
+    },
+    {
+      "id": 15,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Ecosystems",
+      "difficulty": "easy",
+      "question": "Which of the following is a biotic factor in an ecosystem?",
+      "choices": {
+        "A": "Temperature",
+        "B": "Sunlight",
+        "C": "Soil pH",
+        "D": "Bacteria"
+      },
+      "correctAnswer": "D",
+      "explanation": "Biotic factors are living things in an ecosystem. Bacteria are living organisms. Temperature, sunlight, and soil pH are abiotic (non-living) factors."
+    },
+    {
+      "id": 16,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Population Dynamics",
+      "difficulty": "medium",
+      "question": "What is carrying capacity?",
+      "choices": {
+        "A": "The maximum speed at which a population can grow",
+        "B": "The maximum number of individuals an environment can support",
+        "C": "The minimum population needed for survival",
+        "D": "The average population size over time"
+      },
+      "correctAnswer": "B",
+      "explanation": "Carrying capacity is the maximum population size that an environment can sustain indefinitely given the available resources like food, water, and space."
+    },
+    {
+      "id": 17,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Population Dynamics",
+      "difficulty": "easy",
+      "question": "Which of the following would be considered a density-dependent limiting factor?",
+      "choices": {
+        "A": "Earthquake",
+        "B": "Flood",
+        "C": "Disease",
+        "D": "Wildfire"
+      },
+      "correctAnswer": "C",
+      "explanation": "Disease spreads more easily in dense populations, making it density-dependent. Natural disasters like earthquakes, floods, and wildfires affect populations regardless of their density."
+    },
+    {
+      "id": 18,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Ecosystems",
+      "difficulty": "medium",
+      "question": "What is the term for two species competing for the same limited resource?",
+      "choices": {
+        "A": "Mutualism",
+        "B": "Parasitism",
+        "C": "Interspecific competition",
+        "D": "Predation"
+      },
+      "correctAnswer": "C",
+      "explanation": "Interspecific competition occurs when different species compete for the same resource. \"Inter\" means between, and \"specific\" refers to species."
+    },
+    {
+      "id": 19,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Population Dynamics",
+      "difficulty": "hard",
+      "question": "A population of rabbits shows an S-shaped growth curve. What does the leveling-off portion of the curve indicate?",
+      "choices": {
+        "A": "All rabbits have died",
+        "B": "The population has reached carrying capacity",
+        "C": "There is unlimited food available",
+        "D": "The population is decreasing rapidly"
+      },
+      "correctAnswer": "B",
+      "explanation": "The S-curve (logistic growth) levels off when the population reaches the carrying capacity of the environment, where birth and death rates become balanced."
+    },
+    {
+      "id": 20,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Ecosystems",
+      "difficulty": "easy",
+      "question": "In a predator-prey relationship, what typically happens to the predator population when prey becomes scarce?",
+      "choices": {
+        "A": "It increases dramatically",
+        "B": "It stays the same",
+        "C": "It decreases",
+        "D": "It becomes extinct immediately"
+      },
+      "correctAnswer": "C",
+      "explanation": "When prey is scarce, predators have less food, leading to decreased survival and reproduction, which causes the predator population to decline."
+    },
+    {
+      "id": 21,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Population Dynamics",
+      "difficulty": "medium",
+      "question": "What type of relationship exists when a remora fish attaches to a shark for transportation and food scraps, without harming or helping the shark?",
+      "choices": {
+        "A": "Mutualism",
+        "B": "Parasitism",
+        "C": "Commensalism",
+        "D": "Competition"
+      },
+      "correctAnswer": "C",
+      "explanation": "Commensalism is a relationship where one organism benefits and the other is neither helped nor harmed. The remora benefits from transportation and food; the shark is unaffected."
+    },
+    {
+      "id": 22,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Ecosystems",
+      "difficulty": "hard",
+      "question": "Why do invasive species often have a competitive advantage over native species?",
+      "choices": {
+        "A": "They are always larger than native species",
+        "B": "They typically lack natural predators and diseases in the new environment",
+        "C": "They can photosynthesize more efficiently",
+        "D": "They always reproduce faster than native species"
+      },
+      "correctAnswer": "B",
+      "explanation": "Invasive species often thrive because they arrive in new environments without the predators, parasites, and diseases that controlled their populations in their native habitat."
+    },
+    {
+      "id": 23,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Biodiversity",
+      "difficulty": "easy",
+      "question": "What does biodiversity refer to?",
+      "choices": {
+        "A": "The total number of organisms in an area",
+        "B": "The variety of life in an ecosystem",
+        "C": "Only the number of animal species",
+        "D": "The size of an ecosystem"
+      },
+      "correctAnswer": "B",
+      "explanation": "Biodiversity refers to the variety of all living things, including the diversity of species, genetic variation within species, and variety of ecosystems."
+    },
+    {
+      "id": 24,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Biodiversity",
+      "difficulty": "medium",
+      "question": "Why is genetic diversity within a species important for survival?",
+      "choices": {
+        "A": "It makes all organisms identical",
+        "B": "It allows the species to adapt to changing conditions",
+        "C": "It prevents reproduction",
+        "D": "It makes organisms weaker"
+      },
+      "correctAnswer": "B",
+      "explanation": "Genetic diversity provides variation that allows some individuals to survive environmental changes, diseases, or other challenges, ensuring the species can adapt and persist."
+    },
+    {
+      "id": 25,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Biodiversity",
+      "difficulty": "easy",
+      "question": "Which ecosystem typically has the highest biodiversity?",
+      "choices": {
+        "A": "Arctic tundra",
+        "B": "Desert",
+        "C": "Tropical rainforest",
+        "D": "Open ocean"
+      },
+      "correctAnswer": "C",
+      "explanation": "Tropical rainforests have the highest biodiversity of any terrestrial ecosystem, containing over 50% of Earth's species despite covering less than 7% of land area."
+    },
+    {
+      "id": 26,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Biodiversity",
+      "difficulty": "medium",
+      "question": "What is a keystone species?",
+      "choices": {
+        "A": "The most numerous species in an ecosystem",
+        "B": "A species that has a disproportionately large impact on its ecosystem",
+        "C": "The largest predator in a food web",
+        "D": "An endangered species"
+      },
+      "correctAnswer": "B",
+      "explanation": "A keystone species has an outsized effect on ecosystem structure and function relative to its abundance. Removing it causes significant changes to the ecosystem."
+    },
+    {
+      "id": 27,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Biodiversity",
+      "difficulty": "hard",
+      "question": "How does habitat fragmentation reduce biodiversity?",
+      "choices": {
+        "A": "It creates more edge habitat",
+        "B": "It isolates populations, reduces genetic diversity, and limits access to resources",
+        "C": "It increases the total habitat area",
+        "D": "It only affects plant species"
+      },
+      "correctAnswer": "B",
+      "explanation": "Fragmentation breaks habitats into smaller, isolated patches. This isolates populations (reducing genetic exchange), limits movement to resources, and increases edge effects, all reducing biodiversity."
+    },
+    {
+      "id": 28,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Biodiversity",
+      "difficulty": "medium",
+      "question": "What is the primary cause of the current mass extinction event?",
+      "choices": {
+        "A": "Volcanic eruptions",
+        "B": "Meteor impacts",
+        "C": "Human activities",
+        "D": "Ice ages"
+      },
+      "correctAnswer": "C",
+      "explanation": "The current extinction event (the 6th mass extinction) is primarily caused by human activities including habitat destruction, pollution, overexploitation, climate change, and introduction of invasive species."
+    },
+    {
+      "id": 29,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Impact",
+      "difficulty": "easy",
+      "question": "What is the main environmental concern associated with burning fossil fuels?",
+      "choices": {
+        "A": "It uses too much water",
+        "B": "It releases greenhouse gases that contribute to climate change",
+        "C": "It makes the soil acidic",
+        "D": "It decreases oxygen levels immediately"
+      },
+      "correctAnswer": "B",
+      "explanation": "Burning fossil fuels releases carbon dioxide and other greenhouse gases, which trap heat in the atmosphere and contribute to global climate change."
+    },
+    {
+      "id": 30,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Impact",
+      "difficulty": "easy",
+      "question": "What is deforestation?",
+      "choices": {
+        "A": "Planting new trees",
+        "B": "The large-scale removal of forests",
+        "C": "Forest fires",
+        "D": "Trees dying from disease"
+      },
+      "correctAnswer": "B",
+      "explanation": "Deforestation is the permanent removal of trees and forests, often to clear land for agriculture, development, or logging. It has significant environmental impacts."
+    },
+    {
+      "id": 31,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Impact",
+      "difficulty": "medium",
+      "question": "How does agricultural runoff contribute to algal blooms in lakes?",
+      "choices": {
+        "A": "It lowers water temperature",
+        "B": "It adds excess nutrients (nitrogen and phosphorus) to the water",
+        "C": "It increases oxygen levels",
+        "D": "It removes sediment from the water"
+      },
+      "correctAnswer": "B",
+      "explanation": "Fertilizer runoff adds excess nitrogen and phosphorus to water bodies, causing eutrophication. These nutrients fuel rapid algae growth (blooms), which can deplete oxygen and create dead zones."
+    },
+    {
+      "id": 32,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Impact",
+      "difficulty": "medium",
+      "question": "What is bioaccumulation?",
+      "choices": {
+        "A": "Organisms breaking down toxins",
+        "B": "Toxins building up in an organism's body over time",
+        "C": "Bacteria decomposing waste",
+        "D": "Plants absorbing carbon dioxide"
+      },
+      "correctAnswer": "B",
+      "explanation": "Bioaccumulation occurs when organisms absorb toxins faster than they can eliminate them, causing concentrations to build up in their tissues over time."
+    },
+    {
+      "id": 33,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Impact",
+      "difficulty": "hard",
+      "question": "Why do top predators like eagles often have the highest concentrations of toxins like DDT?",
+      "choices": {
+        "A": "They drink the most water",
+        "B": "Toxins become more concentrated at higher trophic levels (biomagnification)",
+        "C": "They are directly exposed to pesticides",
+        "D": "They live the longest"
+      },
+      "correctAnswer": "B",
+      "explanation": "Biomagnification causes toxin concentrations to increase at each trophic level. Top predators consume many contaminated prey animals, accumulating increasingly concentrated toxins."
+    },
+    {
+      "id": 34,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Impact",
+      "difficulty": "easy",
+      "question": "What is the most effective way to reduce your carbon footprint?",
+      "choices": {
+        "A": "Using more plastic products",
+        "B": "Driving more frequently",
+        "C": "Reducing energy consumption and using renewable sources",
+        "D": "Eating more meat"
+      },
+      "correctAnswer": "C",
+      "explanation": "Reducing energy use, choosing renewable energy, eating less meat, and using sustainable transportation all help reduce carbon emissions and your carbon footprint."
+    },
+    {
+      "id": 35,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Impact",
+      "difficulty": "medium",
+      "question": "What is ocean acidification caused by?",
+      "choices": {
+        "A": "Oil spills",
+        "B": "Absorption of excess CO2 from the atmosphere",
+        "C": "Too many fish in the ocean",
+        "D": "Increased sunlight"
+      },
+      "correctAnswer": "B",
+      "explanation": "Ocean acidification occurs when the ocean absorbs excess atmospheric CO2, which reacts with water to form carbonic acid, lowering the ocean's pH."
+    },
+    {
+      "id": 36,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Impact",
+      "difficulty": "medium",
+      "question": "How does ocean acidification affect marine organisms with shells?",
+      "choices": {
+        "A": "It makes their shells thicker",
+        "B": "It makes it harder for them to build and maintain shells",
+        "C": "It has no effect on shells",
+        "D": "It turns their shells into pearls"
+      },
+      "correctAnswer": "B",
+      "explanation": "Acidic water makes it harder for organisms like corals, oysters, and sea urchins to build calcium carbonate shells and skeletons, and can even dissolve existing structures."
+    },
+    {
+      "id": 37,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Impact",
+      "difficulty": "easy",
+      "question": "What is sustainable development?",
+      "choices": {
+        "A": "Building as fast as possible",
+        "B": "Development that meets present needs without compromising future generations",
+        "C": "Stopping all development",
+        "D": "Development only in cities"
+      },
+      "correctAnswer": "B",
+      "explanation": "Sustainable development balances economic growth, environmental protection, and social well-being to ensure resources remain available for future generations."
+    },
+    {
+      "id": 38,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Impact",
+      "difficulty": "hard",
+      "question": "Why are coral reef ecosystems particularly vulnerable to climate change?",
+      "choices": {
+        "A": "Coral can only survive in very cold water",
+        "B": "Coral is sensitive to temperature changes and bleaches when stressed",
+        "C": "Climate change does not affect ocean temperatures",
+        "D": "Coral does not need sunlight"
+      },
+      "correctAnswer": "B",
+      "explanation": "Coral has a narrow temperature tolerance. Even small increases cause coral to expel their symbiotic algae (bleaching). Combined with ocean acidification, this threatens reef ecosystems."
+    },
+    {
+      "id": 39,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Impact",
+      "difficulty": "medium",
+      "question": "What role do wetlands play in environmental protection?",
+      "choices": {
+        "A": "They have no environmental value",
+        "B": "They filter water, prevent flooding, and provide habitat",
+        "C": "They increase pollution",
+        "D": "They only support mosquitoes"
+      },
+      "correctAnswer": "B",
+      "explanation": "Wetlands act as natural water filters, absorb flood waters, store carbon, and provide critical habitat for many species. They are among the most productive ecosystems."
+    },
+    {
+      "id": 40,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Impact",
+      "difficulty": "hard",
+      "question": "A factory upstream releases warm water into a river. What is the most likely immediate effect on aquatic organisms?",
+      "choices": {
+        "A": "Increased reproduction rates",
+        "B": "Decreased dissolved oxygen levels and stress on cold-water species",
+        "C": "No effect on the ecosystem",
+        "D": "More algae will be consumed by fish"
+      },
+      "correctAnswer": "B",
+      "explanation": "Thermal pollution (warm water discharge) reduces dissolved oxygen (warm water holds less O2), stresses cold-water species, and can disrupt aquatic ecosystems."
+    },
+    {
+      "id": 41,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cell Structure",
+      "difficulty": "easy",
+      "question": "Which organelle is known as the \"powerhouse of the cell\"?",
+      "choices": {
+        "A": "Nucleus",
+        "B": "Ribosome",
+        "C": "Mitochondria",
+        "D": "Cell membrane"
+      },
+      "correctAnswer": "C",
+      "explanation": "Mitochondria are called the powerhouse because they produce ATP (energy) through cellular respiration. This is where most of the cell's energy is generated."
+    },
+    {
+      "id": 42,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cell Structure",
+      "difficulty": "easy",
+      "question": "Which structure is found in plant cells but NOT in animal cells?",
+      "choices": {
+        "A": "Nucleus",
+        "B": "Cell wall",
+        "C": "Mitochondria",
+        "D": "Ribosomes"
+      },
+      "correctAnswer": "B",
+      "explanation": "Plant cells have a rigid cell wall made of cellulose that provides structure and support. Animal cells only have a flexible cell membrane."
+    },
+    {
+      "id": 43,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cell Structure",
+      "difficulty": "medium",
+      "question": "What is the primary function of the nucleus?",
+      "choices": {
+        "A": "Energy production",
+        "B": "Protein synthesis",
+        "C": "Storage and transmission of genetic information",
+        "D": "Waste removal"
+      },
+      "correctAnswer": "C",
+      "explanation": "The nucleus contains the cell's DNA and controls gene expression. It stores genetic information and coordinates cell activities including growth, metabolism, and reproduction."
+    },
+    {
+      "id": 44,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cell Structure",
+      "difficulty": "easy",
+      "question": "What is the difference between prokaryotic and eukaryotic cells?",
+      "choices": {
+        "A": "Prokaryotes are larger than eukaryotes",
+        "B": "Eukaryotes have a membrane-bound nucleus, prokaryotes do not",
+        "C": "Prokaryotes have more organelles",
+        "D": "Eukaryotes do not have DNA"
+      },
+      "correctAnswer": "B",
+      "explanation": "The key difference is that eukaryotic cells have a membrane-bound nucleus and organelles, while prokaryotic cells (bacteria) have no nucleus—their DNA is in the cytoplasm."
+    },
+    {
+      "id": 45,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cell Structure",
+      "difficulty": "medium",
+      "question": "Which organelle is responsible for making proteins?",
+      "choices": {
+        "A": "Mitochondria",
+        "B": "Lysosomes",
+        "C": "Ribosomes",
+        "D": "Vacuoles"
+      },
+      "correctAnswer": "C",
+      "explanation": "Ribosomes are the protein factories of the cell. They can be found free in the cytoplasm or attached to the rough endoplasmic reticulum."
+    },
+    {
+      "id": 46,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cell Structure",
+      "difficulty": "medium",
+      "question": "What is the function of the endoplasmic reticulum (ER)?",
+      "choices": {
+        "A": "Storing water",
+        "B": "Transporting materials and making proteins and lipids",
+        "C": "Breaking down waste",
+        "D": "Controlling the cell"
+      },
+      "correctAnswer": "B",
+      "explanation": "The rough ER (with ribosomes) helps make proteins, while the smooth ER makes lipids and helps transport materials through the cell."
+    },
+    {
+      "id": 47,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cell Structure",
+      "difficulty": "hard",
+      "question": "Why do plant cells have a large central vacuole?",
+      "choices": {
+        "A": "To produce energy",
+        "B": "To store water and maintain turgor pressure",
+        "C": "To make proteins",
+        "D": "To store DNA"
+      },
+      "correctAnswer": "B",
+      "explanation": "The large central vacuole stores water, nutrients, and waste. When filled with water, it creates turgor pressure that helps the plant maintain its structure and stay upright."
+    },
+    {
+      "id": 48,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cell Structure",
+      "difficulty": "easy",
+      "question": "Which organelle contains chlorophyll and is the site of photosynthesis?",
+      "choices": {
+        "A": "Mitochondria",
+        "B": "Chloroplast",
+        "C": "Nucleus",
+        "D": "Golgi apparatus"
+      },
+      "correctAnswer": "B",
+      "explanation": "Chloroplasts are found in plant cells and contain the green pigment chlorophyll. They capture light energy and convert it to chemical energy through photosynthesis."
+    },
+    {
+      "id": 49,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cell Structure",
+      "difficulty": "hard",
+      "question": "What is the function of the Golgi apparatus?",
+      "choices": {
+        "A": "DNA replication",
+        "B": "Modifying, packaging, and shipping proteins",
+        "C": "Energy production",
+        "D": "Cell division"
+      },
+      "correctAnswer": "B",
+      "explanation": "The Golgi apparatus (Golgi body) modifies proteins made by the ER, packages them into vesicles, and ships them to their destinations inside or outside the cell."
+    },
+    {
+      "id": 50,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cell Structure",
+      "difficulty": "medium",
+      "question": "Lysosomes are sometimes called \"suicide sacs.\" Why?",
+      "choices": {
+        "A": "They produce energy that can harm the cell",
+        "B": "They contain digestive enzymes that can break down the cell if released",
+        "C": "They divide uncontrollably",
+        "D": "They attack other cells"
+      },
+      "correctAnswer": "B",
+      "explanation": "Lysosomes contain powerful digestive enzymes. If they rupture and release these enzymes into the cytoplasm, they can digest and destroy the cell's own components."
+    },
+    {
+      "id": 51,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Photosynthesis",
+      "difficulty": "easy",
+      "question": "What is the overall equation for photosynthesis?",
+      "choices": {
+        "A": "Glucose + Oxygen → Carbon dioxide + Water + Energy",
+        "B": "Carbon dioxide + Water + Light energy → Glucose + Oxygen",
+        "C": "Oxygen + Glucose → Water + Carbon dioxide",
+        "D": "Water → Hydrogen + Oxygen"
+      },
+      "correctAnswer": "B",
+      "explanation": "Photosynthesis uses carbon dioxide and water, with light energy, to produce glucose (sugar) and oxygen: 6CO2 + 6H2O + light → C6H12O6 + 6O2"
+    },
+    {
+      "id": 52,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Photosynthesis",
+      "difficulty": "easy",
+      "question": "Where does photosynthesis take place in a plant cell?",
+      "choices": {
+        "A": "Mitochondria",
+        "B": "Chloroplast",
+        "C": "Nucleus",
+        "D": "Ribosome"
+      },
+      "correctAnswer": "B",
+      "explanation": "Photosynthesis occurs in the chloroplasts, which contain chlorophyll that captures light energy. The chloroplast is specifically adapted for this process."
+    },
+    {
+      "id": 53,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Photosynthesis",
+      "difficulty": "medium",
+      "question": "What is the role of chlorophyll in photosynthesis?",
+      "choices": {
+        "A": "To produce oxygen",
+        "B": "To absorb light energy",
+        "C": "To release carbon dioxide",
+        "D": "To break down glucose"
+      },
+      "correctAnswer": "B",
+      "explanation": "Chlorophyll is a green pigment that absorbs light energy (especially red and blue wavelengths) and uses it to power the reactions of photosynthesis."
+    },
+    {
+      "id": 54,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Photosynthesis",
+      "difficulty": "medium",
+      "question": "What are the products of the light-dependent reactions of photosynthesis?",
+      "choices": {
+        "A": "Glucose and CO2",
+        "B": "ATP, NADPH, and O2",
+        "C": "Water and glucose",
+        "D": "CO2 and H2O"
+      },
+      "correctAnswer": "B",
+      "explanation": "The light-dependent reactions (in the thylakoid) split water, release oxygen, and produce ATP and NADPH, which are used to power the Calvin cycle."
+    },
+    {
+      "id": 55,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "Where does the Calvin cycle (light-independent reactions) occur?",
+      "choices": {
+        "A": "In the thylakoid membrane",
+        "B": "In the stroma of the chloroplast",
+        "C": "In the mitochondria",
+        "D": "In the cytoplasm"
+      },
+      "correctAnswer": "B",
+      "explanation": "The Calvin cycle occurs in the stroma (fluid-filled space) of the chloroplast, where CO2 is fixed into glucose using the ATP and NADPH from the light reactions."
+    },
+    {
+      "id": 56,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Photosynthesis",
+      "difficulty": "easy",
+      "question": "Why are most plants green?",
+      "choices": {
+        "A": "They absorb green light",
+        "B": "They reflect green light",
+        "C": "They produce green glucose",
+        "D": "They live in green environments"
+      },
+      "correctAnswer": "B",
+      "explanation": "Chlorophyll absorbs red and blue light for photosynthesis and reflects green light, which is why plants appear green to our eyes."
+    },
+    {
+      "id": 57,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Photosynthesis",
+      "difficulty": "hard",
+      "question": "A plant is placed in a sealed container. After several days in darkness, the plant dies. Why?",
+      "choices": {
+        "A": "It ran out of water",
+        "B": "It could not perform photosynthesis to produce glucose for energy",
+        "C": "The temperature was too low",
+        "D": "It produced too much oxygen"
+      },
+      "correctAnswer": "B",
+      "explanation": "Without light, plants cannot photosynthesize to produce glucose. They can only perform cellular respiration, eventually depleting their stored glucose and starving."
+    },
+    {
+      "id": 58,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Photosynthesis",
+      "difficulty": "medium",
+      "question": "What would happen to the rate of photosynthesis if CO2 levels increased (assuming other factors remain constant)?",
+      "choices": {
+        "A": "It would decrease",
+        "B": "It would increase up to a point, then level off",
+        "C": "It would stay the same",
+        "D": "The plant would die immediately"
+      },
+      "correctAnswer": "B",
+      "explanation": "Increased CO2 provides more raw material for the Calvin cycle, increasing photosynthesis. However, other factors (light, temperature) eventually become limiting."
+    },
+    {
+      "id": 59,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cellular Respiration",
+      "difficulty": "easy",
+      "question": "What is the overall equation for cellular respiration?",
+      "choices": {
+        "A": "Carbon dioxide + Water → Glucose + Oxygen",
+        "B": "Glucose + Oxygen → Carbon dioxide + Water + ATP",
+        "C": "ATP → ADP + Energy",
+        "D": "Glucose → Alcohol + CO2"
+      },
+      "correctAnswer": "B",
+      "explanation": "Cellular respiration breaks down glucose using oxygen to produce CO2, water, and ATP energy: C6H12O6 + 6O2 → 6CO2 + 6H2O + ATP"
+    },
+    {
+      "id": 60,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cellular Respiration",
+      "difficulty": "easy",
+      "question": "Where does cellular respiration primarily occur?",
+      "choices": {
+        "A": "Chloroplast",
+        "B": "Nucleus",
+        "C": "Mitochondria",
+        "D": "Cell membrane"
+      },
+      "correctAnswer": "C",
+      "explanation": "Most cellular respiration (specifically the Krebs cycle and electron transport chain) occurs in the mitochondria, though glycolysis occurs in the cytoplasm."
+    },
+    {
+      "id": 61,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cellular Respiration",
+      "difficulty": "medium",
+      "question": "What are the three main stages of cellular respiration?",
+      "choices": {
+        "A": "Light reactions, Calvin cycle, fermentation",
+        "B": "Glycolysis, Krebs cycle, Electron transport chain",
+        "C": "Absorption, digestion, elimination",
+        "D": "Prophase, metaphase, anaphase"
+      },
+      "correctAnswer": "B",
+      "explanation": "Cellular respiration has three stages: Glycolysis (in cytoplasm), Krebs cycle (in mitochondrial matrix), and Electron transport chain (in inner mitochondrial membrane)."
+    },
+    {
+      "id": 62,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cellular Respiration",
+      "difficulty": "medium",
+      "question": "What is the purpose of cellular respiration?",
+      "choices": {
+        "A": "To produce oxygen",
+        "B": "To convert light energy to chemical energy",
+        "C": "To break down glucose and release ATP energy",
+        "D": "To synthesize proteins"
+      },
+      "correctAnswer": "C",
+      "explanation": "The purpose of cellular respiration is to break down glucose and other organic molecules to release energy stored in their bonds and capture it in ATP."
+    },
+    {
+      "id": 63,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cellular Respiration",
+      "difficulty": "hard",
+      "question": "How many ATP molecules are produced from one glucose molecule during complete aerobic respiration?",
+      "choices": {
+        "A": "2 ATP",
+        "B": "4 ATP",
+        "C": "36-38 ATP",
+        "D": "100 ATP"
+      },
+      "correctAnswer": "C",
+      "explanation": "Complete aerobic respiration produces about 36-38 ATP per glucose molecule: 2 from glycolysis, 2 from the Krebs cycle, and 32-34 from the electron transport chain."
+    },
+    {
+      "id": 64,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cellular Respiration",
+      "difficulty": "medium",
+      "question": "What happens during glycolysis?",
+      "choices": {
+        "A": "Glucose is split into two pyruvate molecules",
+        "B": "Oxygen is consumed",
+        "C": "Carbon dioxide is released",
+        "D": "Water is produced"
+      },
+      "correctAnswer": "A",
+      "explanation": "Glycolysis (meaning \"sugar splitting\") breaks one 6-carbon glucose molecule into two 3-carbon pyruvate molecules, producing 2 ATP and 2 NADH."
+    },
+    {
+      "id": 65,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cellular Respiration",
+      "difficulty": "hard",
+      "question": "What is fermentation and when does it occur?",
+      "choices": {
+        "A": "It only occurs in plants",
+        "B": "It is an anaerobic process that occurs when oxygen is unavailable",
+        "C": "It produces more ATP than aerobic respiration",
+        "D": "It requires sunlight"
+      },
+      "correctAnswer": "B",
+      "explanation": "Fermentation is an anaerobic (without oxygen) process that allows glycolysis to continue when O2 is absent. It produces only 2 ATP per glucose and creates lactic acid or alcohol."
+    },
+    {
+      "id": 66,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cellular Respiration",
+      "difficulty": "easy",
+      "question": "How are photosynthesis and cellular respiration related?",
+      "choices": {
+        "A": "They are the same process",
+        "B": "They are opposite processes that cycle matter and energy",
+        "C": "They only occur in plants",
+        "D": "They do not have any relationship"
+      },
+      "correctAnswer": "B",
+      "explanation": "Photosynthesis and cellular respiration are complementary processes. Photosynthesis produces glucose and O2; respiration uses glucose and O2 to produce CO2 and H2O."
+    },
+    {
+      "id": 67,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cell Membrane",
+      "difficulty": "easy",
+      "question": "What is the cell membrane primarily made of?",
+      "choices": {
+        "A": "Proteins only",
+        "B": "Carbohydrates only",
+        "C": "A phospholipid bilayer",
+        "D": "Cellulose"
+      },
+      "correctAnswer": "C",
+      "explanation": "The cell membrane consists mainly of a phospholipid bilayer with embedded proteins. The phospholipids have hydrophilic heads and hydrophobic tails."
+    },
+    {
+      "id": 68,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cell Membrane",
+      "difficulty": "medium",
+      "question": "What does it mean that the cell membrane is \"selectively permeable\"?",
+      "choices": {
+        "A": "Nothing can pass through it",
+        "B": "Everything can pass through it",
+        "C": "Only certain substances can pass through",
+        "D": "It is made of selective proteins"
+      },
+      "correctAnswer": "C",
+      "explanation": "Selectively permeable means the membrane allows some substances to pass through while blocking others, based on size, charge, and other properties."
+    },
+    {
+      "id": 69,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Transport",
+      "difficulty": "easy",
+      "question": "What type of transport requires NO energy from the cell?",
+      "choices": {
+        "A": "Active transport",
+        "B": "Passive transport",
+        "C": "Endocytosis",
+        "D": "Exocytosis"
+      },
+      "correctAnswer": "B",
+      "explanation": "Passive transport (diffusion, osmosis, facilitated diffusion) moves substances down their concentration gradient without requiring cellular energy (ATP)."
+    },
+    {
+      "id": 70,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Transport",
+      "difficulty": "medium",
+      "question": "What is facilitated diffusion?",
+      "choices": {
+        "A": "Active transport using ATP",
+        "B": "Passive transport using transport proteins",
+        "C": "Movement against the concentration gradient",
+        "D": "Transport that only moves water"
+      },
+      "correctAnswer": "B",
+      "explanation": "Facilitated diffusion is passive transport where proteins help larger or charged molecules cross the membrane down their concentration gradient, without using ATP."
+    },
+    {
+      "id": 71,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Transport",
+      "difficulty": "medium",
+      "question": "What is active transport?",
+      "choices": {
+        "A": "Transport that does not require energy",
+        "B": "Transport that moves substances from low to high concentration using ATP",
+        "C": "Random movement of molecules",
+        "D": "Transport that only moves gases"
+      },
+      "correctAnswer": "B",
+      "explanation": "Active transport uses cellular energy (ATP) to move substances against their concentration gradient—from areas of low concentration to high concentration."
+    },
+    {
+      "id": 72,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Transport",
+      "difficulty": "hard",
+      "question": "The sodium-potassium pump moves 3 Na+ out of the cell and 2 K+ into the cell. This is an example of:",
+      "choices": {
+        "A": "Passive transport",
+        "B": "Osmosis",
+        "C": "Active transport",
+        "D": "Diffusion"
+      },
+      "correctAnswer": "C",
+      "explanation": "The Na+/K+ pump uses ATP to move ions against their concentration gradients. It's a classic example of active transport, essential for nerve and muscle function."
+    },
+    {
+      "id": 73,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Cell Membrane",
+      "difficulty": "easy",
+      "question": "What is the function of proteins embedded in the cell membrane?",
+      "choices": {
+        "A": "To provide color to the cell",
+        "B": "To transport substances and act as receptors",
+        "C": "To store genetic information",
+        "D": "To produce energy"
+      },
+      "correctAnswer": "B",
+      "explanation": "Membrane proteins serve many functions: channel proteins allow specific substances through, carrier proteins transport molecules, and receptor proteins receive chemical signals."
+    },
+    {
+      "id": 74,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Transport",
+      "difficulty": "hard",
+      "question": "A cell is placed in a solution with a higher solute concentration than inside the cell. What will happen?",
+      "choices": {
+        "A": "Water will move into the cell",
+        "B": "Water will move out of the cell",
+        "C": "No water movement will occur",
+        "D": "The cell will explode"
+      },
+      "correctAnswer": "B",
+      "explanation": "In a hypertonic solution (higher solute outside), water moves out of the cell by osmosis, causing the cell to shrink (crenation in animal cells, plasmolysis in plant cells)."
+    },
+    {
+      "id": 75,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Diffusion",
+      "difficulty": "easy",
+      "question": "What is diffusion?",
+      "choices": {
+        "A": "Movement of water across a membrane",
+        "B": "Movement of molecules from high to low concentration",
+        "C": "Movement requiring energy",
+        "D": "Movement of molecules from low to high concentration"
+      },
+      "correctAnswer": "B",
+      "explanation": "Diffusion is the passive movement of molecules from an area of higher concentration to an area of lower concentration until equilibrium is reached."
+    },
+    {
+      "id": 76,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Osmosis",
+      "difficulty": "easy",
+      "question": "What is osmosis?",
+      "choices": {
+        "A": "The diffusion of any substance across a membrane",
+        "B": "The diffusion of water across a selectively permeable membrane",
+        "C": "Active transport of water",
+        "D": "The diffusion of glucose"
+      },
+      "correctAnswer": "B",
+      "explanation": "Osmosis is specifically the diffusion of water molecules across a selectively permeable membrane from an area of higher water concentration to lower water concentration."
+    },
+    {
+      "id": 77,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Osmosis",
+      "difficulty": "medium",
+      "question": "A cell is placed in a hypotonic solution. What will happen to the cell?",
+      "choices": {
+        "A": "It will shrink",
+        "B": "It will swell or possibly burst",
+        "C": "It will remain unchanged",
+        "D": "It will produce more protein"
+      },
+      "correctAnswer": "B",
+      "explanation": "In a hypotonic solution (lower solute outside), water enters the cell by osmosis, causing it to swell. Animal cells may burst (lyse); plant cells are protected by their cell wall."
+    },
+    {
+      "id": 78,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Osmosis",
+      "difficulty": "medium",
+      "question": "What is an isotonic solution?",
+      "choices": {
+        "A": "A solution with higher solute concentration than the cell",
+        "B": "A solution with lower solute concentration than the cell",
+        "C": "A solution with equal solute concentration as the cell",
+        "D": "A solution with no solutes"
+      },
+      "correctAnswer": "C",
+      "explanation": "In an isotonic solution, the solute concentration is equal inside and outside the cell. Water moves in and out at equal rates, so the cell maintains its size."
+    },
+    {
+      "id": 79,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Diffusion",
+      "difficulty": "hard",
+      "question": "Which factor would NOT increase the rate of diffusion?",
+      "choices": {
+        "A": "Higher temperature",
+        "B": "Larger concentration gradient",
+        "C": "Larger molecule size",
+        "D": "Shorter diffusion distance"
+      },
+      "correctAnswer": "C",
+      "explanation": "Larger molecules diffuse more slowly because they move with less speed. Higher temperature, larger gradients, and shorter distances all increase diffusion rate."
+    },
+    {
+      "id": 80,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Osmosis",
+      "difficulty": "hard",
+      "question": "Why is it dangerous to drink large amounts of distilled water?",
+      "choices": {
+        "A": "Distilled water is acidic",
+        "B": "Water would move into blood cells by osmosis, potentially causing them to burst",
+        "C": "Distilled water contains toxins",
+        "D": "It has no effect on the body"
+      },
+      "correctAnswer": "B",
+      "explanation": "Distilled water is hypotonic to blood cells. Large amounts could cause water to enter cells by osmosis, potentially causing cells to swell and lyse (hemolysis)."
+    },
+    {
+      "id": 81,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "DNA Structure",
+      "difficulty": "easy",
+      "question": "What are the four nitrogen bases found in DNA?",
+      "choices": {
+        "A": "Adenine, Uracil, Cytosine, Guanine",
+        "B": "Adenine, Thymine, Cytosine, Guanine",
+        "C": "Alanine, Threonine, Cysteine, Glycine",
+        "D": "Adenine, Thymine, Cysteine, Guanine"
+      },
+      "correctAnswer": "B",
+      "explanation": "DNA contains four bases: Adenine (A), Thymine (T), Cytosine (C), and Guanine (G). RNA has Uracil instead of Thymine."
+    },
+    {
+      "id": 82,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "DNA Structure",
+      "difficulty": "easy",
+      "question": "According to Chargaff's rules, which bases pair together in DNA?",
+      "choices": {
+        "A": "A-G and T-C",
+        "B": "A-T and C-G",
+        "C": "A-C and T-G",
+        "D": "A-A and T-T"
+      },
+      "correctAnswer": "B",
+      "explanation": "Adenine pairs with Thymine (A-T) using two hydrogen bonds, and Cytosine pairs with Guanine (C-G) using three hydrogen bonds."
+    },
+    {
+      "id": 83,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "DNA Structure",
+      "difficulty": "medium",
+      "question": "What is a nucleotide composed of?",
+      "choices": {
+        "A": "Sugar, phosphate group, and nitrogen base",
+        "B": "Protein, sugar, and lipid",
+        "C": "Amino acids only",
+        "D": "Phosphate groups only"
+      },
+      "correctAnswer": "A",
+      "explanation": "A nucleotide has three parts: a 5-carbon sugar (deoxyribose in DNA), a phosphate group, and a nitrogen-containing base."
+    },
+    {
+      "id": 84,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "DNA Structure",
+      "difficulty": "easy",
+      "question": "What shape is the DNA molecule?",
+      "choices": {
+        "A": "Single strand",
+        "B": "Double helix",
+        "C": "Circle",
+        "D": "Square"
+      },
+      "correctAnswer": "B",
+      "explanation": "DNA is a double helix—two strands wound around each other like a twisted ladder. The \"rungs\" are base pairs, and the \"rails\" are sugar-phosphate backbones."
+    },
+    {
+      "id": 85,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "DNA Replication",
+      "difficulty": "medium",
+      "question": "What enzyme unzips the DNA double helix during replication?",
+      "choices": {
+        "A": "DNA polymerase",
+        "B": "Helicase",
+        "C": "Ligase",
+        "D": "RNA polymerase"
+      },
+      "correctAnswer": "B",
+      "explanation": "Helicase breaks the hydrogen bonds between base pairs, \"unzipping\" the DNA so each strand can serve as a template for a new complementary strand."
+    },
+    {
+      "id": 86,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "DNA Replication",
+      "difficulty": "medium",
+      "question": "What is the role of DNA polymerase during replication?",
+      "choices": {
+        "A": "To unwind the DNA",
+        "B": "To add new nucleotides to the growing strand",
+        "C": "To join DNA fragments together",
+        "D": "To destroy the original DNA"
+      },
+      "correctAnswer": "B",
+      "explanation": "DNA polymerase reads the template strand and adds complementary nucleotides to build a new strand. It also proofreads for errors."
+    },
+    {
+      "id": 87,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "DNA Replication",
+      "difficulty": "hard",
+      "question": "DNA replication is described as \"semi-conservative.\" What does this mean?",
+      "choices": {
+        "A": "Only half the DNA is replicated",
+        "B": "Each new DNA molecule has one original strand and one new strand",
+        "C": "The original DNA is completely destroyed",
+        "D": "Two completely new DNA molecules are made"
+      },
+      "correctAnswer": "B",
+      "explanation": "Semi-conservative means each daughter DNA molecule contains one original (parent) strand and one newly synthesized strand. Half is \"conserved\" from the parent."
+    },
+    {
+      "id": 88,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "DNA Replication",
+      "difficulty": "easy",
+      "question": "Why is accurate DNA replication important?",
+      "choices": {
+        "A": "It is not important",
+        "B": "To ensure genetic information is passed on correctly",
+        "C": "To create new genes",
+        "D": "To reduce cell size"
+      },
+      "correctAnswer": "B",
+      "explanation": "Accurate DNA replication ensures that genetic information is passed faithfully to daughter cells and offspring. Errors (mutations) can cause problems."
+    },
+    {
+      "id": 89,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "DNA Structure",
+      "difficulty": "hard",
+      "question": "If a DNA sample is 22% adenine, what percentage is cytosine?",
+      "choices": {
+        "A": "22%",
+        "B": "28%",
+        "C": "44%",
+        "D": "78%"
+      },
+      "correctAnswer": "B",
+      "explanation": "A pairs with T, so T is also 22%. A + T = 44%. The remaining 56% is C + G. Since C = G, each is 28%."
+    },
+    {
+      "id": 90,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "DNA Replication",
+      "difficulty": "hard",
+      "question": "What is the function of DNA ligase in replication?",
+      "choices": {
+        "A": "To unzip the DNA helix",
+        "B": "To add nucleotides",
+        "C": "To join Okazaki fragments on the lagging strand",
+        "D": "To start replication"
+      },
+      "correctAnswer": "C",
+      "explanation": "DNA ligase joins the Okazaki fragments (short DNA pieces) on the lagging strand, creating a continuous new strand. It seals the \"nicks\" in the backbone."
+    },
+    {
+      "id": 91,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Chromosomes",
+      "difficulty": "easy",
+      "question": "Where are chromosomes located in a eukaryotic cell?",
+      "choices": {
+        "A": "In the cytoplasm",
+        "B": "In the nucleus",
+        "C": "In the mitochondria",
+        "D": "In the cell membrane"
+      },
+      "correctAnswer": "B",
+      "explanation": "In eukaryotic cells, chromosomes are located in the nucleus. They contain the cell's genetic material (DNA) wrapped around proteins called histones."
+    },
+    {
+      "id": 92,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Chromosomes",
+      "difficulty": "easy",
+      "question": "How many chromosomes do normal human body cells have?",
+      "choices": {
+        "A": "23",
+        "B": "46",
+        "C": "92",
+        "D": "12"
+      },
+      "correctAnswer": "B",
+      "explanation": "Normal human body cells (somatic cells) have 46 chromosomes, or 23 pairs. One chromosome of each pair comes from each parent."
+    },
+    {
+      "id": 93,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Chromosomes",
+      "difficulty": "medium",
+      "question": "What is the difference between a diploid and haploid cell?",
+      "choices": {
+        "A": "Diploid cells have one set of chromosomes; haploid have two",
+        "B": "Diploid cells have two sets of chromosomes; haploid have one",
+        "C": "They are the same thing",
+        "D": "Diploid cells are larger"
+      },
+      "correctAnswer": "B",
+      "explanation": "Diploid cells (2n) have two complete sets of chromosomes (like human body cells with 46). Haploid cells (n) have one set (like human gametes with 23)."
+    },
+    {
+      "id": 94,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Chromosomes",
+      "difficulty": "medium",
+      "question": "What are homologous chromosomes?",
+      "choices": {
+        "A": "Identical copies of the same chromosome",
+        "B": "Chromosome pairs that carry genes for the same traits",
+        "C": "Chromosomes found only in males",
+        "D": "Chromosomes that are different sizes"
+      },
+      "correctAnswer": "B",
+      "explanation": "Homologous chromosomes are matching pairs—one from each parent. They have the same genes at the same locations but may have different alleles."
+    },
+    {
+      "id": 95,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Chromosomes",
+      "difficulty": "hard",
+      "question": "What are sister chromatids?",
+      "choices": {
+        "A": "Chromosomes from different parents",
+        "B": "Identical copies of a chromosome joined at the centromere",
+        "C": "The X and Y chromosomes",
+        "D": "Chromosomes in different cells"
+      },
+      "correctAnswer": "B",
+      "explanation": "Sister chromatids are identical copies of a chromosome, produced during DNA replication, joined together at the centromere until they separate during cell division."
+    },
+    {
+      "id": 96,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Chromosomes",
+      "difficulty": "medium",
+      "question": "What determines biological sex in humans?",
+      "choices": {
+        "A": "The number of chromosomes",
+        "B": "The X and Y sex chromosomes",
+        "C": "The size of cells",
+        "D": "The number of autosomes"
+      },
+      "correctAnswer": "B",
+      "explanation": "Biological sex is determined by sex chromosomes: XX typically results in female development, while XY typically results in male development."
+    },
+    {
+      "id": 97,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Mitosis",
+      "difficulty": "easy",
+      "question": "What is the purpose of mitosis?",
+      "choices": {
+        "A": "Sexual reproduction",
+        "B": "Growth, repair, and asexual reproduction",
+        "C": "Producing gametes",
+        "D": "Reducing chromosome number"
+      },
+      "correctAnswer": "B",
+      "explanation": "Mitosis produces two identical daughter cells with the same chromosome number as the parent. It's used for growth, tissue repair, and asexual reproduction."
+    },
+    {
+      "id": 98,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Mitosis",
+      "difficulty": "medium",
+      "question": "What are the four main phases of mitosis?",
+      "choices": {
+        "A": "Prophase, Metaphase, Anaphase, Telophase",
+        "B": "Interphase, Synthesis, Growth, Division",
+        "C": "Beginning, Middle, End, Rest",
+        "D": "Replication, Translation, Transcription, Expression"
+      },
+      "correctAnswer": "A",
+      "explanation": "The four phases of mitosis are Prophase (chromosomes condense), Metaphase (align at middle), Anaphase (separate apart), and Telophase (two nuclei form)."
+    },
+    {
+      "id": 99,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Mitosis",
+      "difficulty": "medium",
+      "question": "During which phase of mitosis do chromosomes line up in the middle of the cell?",
+      "choices": {
+        "A": "Prophase",
+        "B": "Metaphase",
+        "C": "Anaphase",
+        "D": "Telophase"
+      },
+      "correctAnswer": "B",
+      "explanation": "During metaphase, chromosomes line up along the metaphase plate (cell's equator). \"Meta\" means middle—chromosomes are in the middle."
+    },
+    {
+      "id": 100,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Mitosis",
+      "difficulty": "easy",
+      "question": "How many daughter cells are produced by mitosis?",
+      "choices": {
+        "A": "1",
+        "B": "2",
+        "C": "4",
+        "D": "8"
+      },
+      "correctAnswer": "B",
+      "explanation": "Mitosis produces two daughter cells that are genetically identical to each other and to the parent cell."
+    },
+    {
+      "id": 101,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Meiosis",
+      "difficulty": "easy",
+      "question": "What is the purpose of meiosis?",
+      "choices": {
+        "A": "Growth and repair",
+        "B": "To produce gametes (sex cells)",
+        "C": "To produce identical cells",
+        "D": "To double the chromosome number"
+      },
+      "correctAnswer": "B",
+      "explanation": "Meiosis produces gametes (eggs and sperm) with half the chromosome number (haploid), enabling sexual reproduction."
+    },
+    {
+      "id": 102,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Meiosis",
+      "difficulty": "medium",
+      "question": "How many daughter cells are produced by meiosis?",
+      "choices": {
+        "A": "1",
+        "B": "2",
+        "C": "4",
+        "D": "8"
+      },
+      "correctAnswer": "C",
+      "explanation": "Meiosis involves two divisions and produces four haploid daughter cells, each with half the chromosome number of the parent cell."
+    },
+    {
+      "id": 103,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Meiosis",
+      "difficulty": "medium",
+      "question": "What happens during crossing over in meiosis?",
+      "choices": {
+        "A": "Chromosomes double in number",
+        "B": "Homologous chromosomes exchange genetic material",
+        "C": "Sister chromatids separate",
+        "D": "The cell membrane divides"
+      },
+      "correctAnswer": "B",
+      "explanation": "Crossing over occurs during Prophase I when homologous chromosomes exchange segments of DNA. This increases genetic diversity in offspring."
+    },
+    {
+      "id": 104,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Meiosis",
+      "difficulty": "hard",
+      "question": "How does meiosis create genetic variation?",
+      "choices": {
+        "A": "By copying DNA exactly",
+        "B": "Through crossing over and independent assortment",
+        "C": "By producing identical cells",
+        "D": "By skipping DNA replication"
+      },
+      "correctAnswer": "B",
+      "explanation": "Meiosis creates variation through crossing over (exchanging DNA segments) and independent assortment (random alignment of homologous pairs), creating unique gamete combinations."
+    },
+    {
+      "id": 105,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Comparison",
+      "difficulty": "hard",
+      "question": "What is a key difference between mitosis and meiosis?",
+      "choices": {
+        "A": "Mitosis produces haploid cells; meiosis produces diploid cells",
+        "B": "Mitosis produces 2 diploid cells; meiosis produces 4 haploid cells",
+        "C": "Mitosis only occurs in gametes",
+        "D": "Meiosis produces identical cells"
+      },
+      "correctAnswer": "B",
+      "explanation": "Mitosis: 1 division → 2 identical diploid cells. Meiosis: 2 divisions → 4 genetically different haploid cells."
+    },
+    {
+      "id": 106,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Meiosis",
+      "difficulty": "hard",
+      "question": "During which phase of meiosis do homologous chromosomes separate?",
+      "choices": {
+        "A": "Prophase I",
+        "B": "Metaphase I",
+        "C": "Anaphase I",
+        "D": "Anaphase II"
+      },
+      "correctAnswer": "C",
+      "explanation": "Homologous chromosomes separate during Anaphase I. Sister chromatids stay together until they separate during Anaphase II."
+    },
+    {
+      "id": 107,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Inheritance",
+      "difficulty": "easy",
+      "question": "What is an allele?",
+      "choices": {
+        "A": "A type of chromosome",
+        "B": "A different form of a gene",
+        "C": "A type of cell",
+        "D": "A type of protein"
+      },
+      "correctAnswer": "B",
+      "explanation": "Alleles are different versions of the same gene. For example, a gene for flower color might have a purple allele and a white allele."
+    },
+    {
+      "id": 108,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Inheritance",
+      "difficulty": "easy",
+      "question": "What is a dominant allele?",
+      "choices": {
+        "A": "An allele that is always inherited",
+        "B": "An allele that masks the expression of another allele",
+        "C": "An allele that only appears in males",
+        "D": "An allele that causes disease"
+      },
+      "correctAnswer": "B",
+      "explanation": "A dominant allele is expressed even when only one copy is present. It \"masks\" the recessive allele. Dominant alleles are typically shown with capital letters (A)."
+    },
+    {
+      "id": 109,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Inheritance",
+      "difficulty": "easy",
+      "question": "What is the genotype of an organism?",
+      "choices": {
+        "A": "Its physical appearance",
+        "B": "Its genetic makeup",
+        "C": "Its environment",
+        "D": "Its behavior"
+      },
+      "correctAnswer": "B",
+      "explanation": "Genotype refers to an organism's genetic composition—the actual alleles it has (like Aa or BB). Phenotype is the physical expression of those genes."
+    },
+    {
+      "id": 110,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Inheritance",
+      "difficulty": "easy",
+      "question": "What is a phenotype?",
+      "choices": {
+        "A": "The genetic makeup of an organism",
+        "B": "The physical characteristics of an organism",
+        "C": "The number of chromosomes",
+        "D": "The type of mutation"
+      },
+      "correctAnswer": "B",
+      "explanation": "Phenotype is the observable characteristics of an organism—what you can see (like brown eyes, tall height)—resulting from the interaction of genotype and environment."
+    },
+    {
+      "id": 111,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Punnett Squares",
+      "difficulty": "medium",
+      "question": "In a cross between Tt and Tt, what percentage of offspring would be expected to be homozygous recessive (tt)?",
+      "choices": {
+        "A": "0%",
+        "B": "25%",
+        "C": "50%",
+        "D": "100%"
+      },
+      "correctAnswer": "B",
+      "explanation": "Using a Punnett square for Tt × Tt: TT (25%), Tt (50%), tt (25%). One out of four offspring (25%) would be homozygous recessive (tt)."
+    },
+    {
+      "id": 112,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Inheritance",
+      "difficulty": "medium",
+      "question": "What does it mean if an organism is heterozygous for a trait?",
+      "choices": {
+        "A": "It has two identical alleles",
+        "B": "It has two different alleles",
+        "C": "It has no alleles",
+        "D": "It has only recessive alleles"
+      },
+      "correctAnswer": "B",
+      "explanation": "Heterozygous means having two different alleles for a gene (like Aa). Homozygous means having two identical alleles (like AA or aa)."
+    },
+    {
+      "id": 113,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Punnett Squares",
+      "difficulty": "medium",
+      "question": "If a homozygous dominant (BB) organism crosses with a homozygous recessive (bb) organism, what will all offspring be?",
+      "choices": {
+        "A": "BB",
+        "B": "bb",
+        "C": "Bb",
+        "D": "A mix of BB and bb"
+      },
+      "correctAnswer": "C",
+      "explanation": "In BB × bb, each offspring receives B from one parent and b from the other, making all offspring Bb (heterozygous)."
+    },
+    {
+      "id": 114,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Inheritance",
+      "difficulty": "hard",
+      "question": "A man with type A blood (IAi) and a woman with type B blood (IBi) have children. What blood types are possible?",
+      "choices": {
+        "A": "Only type AB",
+        "B": "Types A, B, AB, and O",
+        "C": "Only types A and B",
+        "D": "Only type O"
+      },
+      "correctAnswer": "B",
+      "explanation": "Crossing IAi × IBi can produce: IAIB (AB), IAi (A), IBi (B), and ii (O). All four blood types are possible."
+    },
+    {
+      "id": 115,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Inheritance",
+      "difficulty": "hard",
+      "question": "What is incomplete dominance?",
+      "choices": {
+        "A": "When one allele completely masks another",
+        "B": "When the heterozygous phenotype is a blend of both homozygous phenotypes",
+        "C": "When both alleles are equally expressed",
+        "D": "When alleles are on different chromosomes"
+      },
+      "correctAnswer": "B",
+      "explanation": "Incomplete dominance produces a blended phenotype. For example, crossing red (RR) and white (WW) flowers produces pink (RW) offspring."
+    },
+    {
+      "id": 116,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Inheritance",
+      "difficulty": "medium",
+      "question": "What is codominance?",
+      "choices": {
+        "A": "When one allele is dominant over another",
+        "B": "When both alleles are fully expressed in the phenotype",
+        "C": "When alleles blend together",
+        "D": "When genes are linked"
+      },
+      "correctAnswer": "B",
+      "explanation": "In codominance, both alleles are fully and separately expressed. For example, a cow with red and white alleles shows both red AND white patches (not pink)."
+    },
+    {
+      "id": 117,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Punnett Squares",
+      "difficulty": "hard",
+      "question": "In a dihybrid cross (AaBb × AaBb), what is the expected phenotypic ratio?",
+      "choices": {
+        "A": "3:1",
+        "B": "1:2:1",
+        "C": "9:3:3:1",
+        "D": "1:1:1:1"
+      },
+      "correctAnswer": "C",
+      "explanation": "A dihybrid cross between two heterozygotes produces a 9:3:3:1 phenotypic ratio: 9 dominant-dominant, 3 dominant-recessive, 3 recessive-dominant, 1 recessive-recessive."
+    },
+    {
+      "id": 118,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Inheritance",
+      "difficulty": "hard",
+      "question": "Color blindness is an X-linked recessive trait. If a carrier mother (XCXc) has children with a normal father (XCY), what percentage of sons would be expected to be colorblind?",
+      "choices": {
+        "A": "0%",
+        "B": "25%",
+        "C": "50%",
+        "D": "100%"
+      },
+      "correctAnswer": "C",
+      "explanation": "Sons get Y from dad and either XC or Xc from mom. Half of sons would be XCY (normal) and half would be XcY (colorblind). 50% of sons would be colorblind."
+    },
+    {
+      "id": 119,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Genotype/Phenotype",
+      "difficulty": "easy",
+      "question": "If brown eye color (B) is dominant over blue (b), what would be the phenotype of an individual with genotype Bb?",
+      "choices": {
+        "A": "Blue eyes",
+        "B": "Brown eyes",
+        "C": "Green eyes",
+        "D": "One brown eye, one blue eye"
+      },
+      "correctAnswer": "B",
+      "explanation": "Since B (brown) is dominant, only one copy is needed to express brown eyes. A Bb individual would have brown eyes."
+    },
+    {
+      "id": 120,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Genotype/Phenotype",
+      "difficulty": "medium",
+      "question": "Two brown-eyed parents have a blue-eyed child. What are the parents' genotypes?",
+      "choices": {
+        "A": "Both BB",
+        "B": "Both Bb",
+        "C": "One BB, one Bb",
+        "D": "Both bb"
+      },
+      "correctAnswer": "B",
+      "explanation": "For a blue-eyed (bb) child, both parents must carry the recessive b allele. Since they have brown eyes, they must be Bb (heterozygous)."
+    },
+    {
+      "id": 121,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Genotype/Phenotype",
+      "difficulty": "medium",
+      "question": "Can two organisms have the same phenotype but different genotypes?",
+      "choices": {
+        "A": "No, never",
+        "B": "Yes, if one is homozygous dominant and one is heterozygous",
+        "C": "Yes, but only in plants",
+        "D": "Only if they are identical twins"
+      },
+      "correctAnswer": "B",
+      "explanation": "Yes! For example, BB and Bb both produce the dominant phenotype. They look the same (same phenotype) but have different genotypes."
+    },
+    {
+      "id": 122,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Genotype/Phenotype",
+      "difficulty": "easy",
+      "question": "If an organism's genotype is \"tt,\" this organism is:",
+      "choices": {
+        "A": "Heterozygous",
+        "B": "Homozygous dominant",
+        "C": "Homozygous recessive",
+        "D": "Codominant"
+      },
+      "correctAnswer": "C",
+      "explanation": "Homozygous means having two identical alleles. Since both alleles are the recessive \"t,\" the organism is homozygous recessive."
+    },
+    {
+      "id": 123,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Genotype/Phenotype",
+      "difficulty": "hard",
+      "question": "An organism shows the recessive phenotype. What can you conclude about its genotype?",
+      "choices": {
+        "A": "It could be either homozygous or heterozygous",
+        "B": "It must be homozygous recessive",
+        "C": "It must be heterozygous",
+        "D": "Nothing can be concluded"
+      },
+      "correctAnswer": "B",
+      "explanation": "For a recessive trait to be expressed, the organism must have two copies of the recessive allele. It must be homozygous recessive."
+    },
+    {
+      "id": 124,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Genotype/Phenotype",
+      "difficulty": "hard",
+      "question": "Why can environment affect phenotype but not genotype?",
+      "choices": {
+        "A": "Environment changes DNA sequences",
+        "B": "Environment can influence how genes are expressed without changing the genes",
+        "C": "Environment only affects plants",
+        "D": "Environment and genes are unrelated"
+      },
+      "correctAnswer": "B",
+      "explanation": "Genotype is fixed at fertilization, but environment can affect how genes are expressed. For example, nutrition affects height even though height genes don't change."
+    },
+    {
+      "id": 125,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Mutations",
+      "difficulty": "easy",
+      "question": "What is a mutation?",
+      "choices": {
+        "A": "A change in the DNA sequence",
+        "B": "A type of cell division",
+        "C": "A normal part of replication",
+        "D": "A type of chromosome"
+      },
+      "correctAnswer": "A",
+      "explanation": "A mutation is any change in the nucleotide sequence of DNA. Mutations can occur spontaneously or be caused by environmental factors."
+    },
+    {
+      "id": 126,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Mutations",
+      "difficulty": "medium",
+      "question": "Which type of mutation involves a single nucleotide being replaced by another?",
+      "choices": {
+        "A": "Insertion",
+        "B": "Deletion",
+        "C": "Point mutation (substitution)",
+        "D": "Translocation"
+      },
+      "correctAnswer": "C",
+      "explanation": "A point mutation (substitution) occurs when one nucleotide is replaced by a different nucleotide. This may or may not change the resulting protein."
+    },
+    {
+      "id": 127,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Mutations",
+      "difficulty": "medium",
+      "question": "What is a frameshift mutation?",
+      "choices": {
+        "A": "A mutation that doesn't change the protein",
+        "B": "A mutation caused by insertion or deletion that shifts the reading frame",
+        "C": "A mutation that only affects one codon",
+        "D": "A beneficial mutation"
+      },
+      "correctAnswer": "B",
+      "explanation": "Frameshift mutations occur when nucleotides are inserted or deleted (not in multiples of 3), shifting the reading frame and changing all amino acids after that point."
+    },
+    {
+      "id": 128,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Mutations",
+      "difficulty": "easy",
+      "question": "Which type of mutation is most likely to be passed to offspring?",
+      "choices": {
+        "A": "A mutation in skin cells",
+        "B": "A mutation in gametes (sex cells)",
+        "C": "A mutation in muscle cells",
+        "D": "A mutation in nerve cells"
+      },
+      "correctAnswer": "B",
+      "explanation": "Only mutations in gametes (eggs and sperm) can be passed to offspring. Mutations in body cells (somatic mutations) affect only that individual."
+    },
+    {
+      "id": 129,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Mutations",
+      "difficulty": "hard",
+      "question": "Why are some mutations \"silent\" and have no effect on the organism?",
+      "choices": {
+        "A": "All mutations are harmful",
+        "B": "The genetic code is redundant, so some changes don't alter the amino acid",
+        "C": "Silent mutations only occur in non-coding DNA",
+        "D": "Silent mutations are immediately repaired"
+      },
+      "correctAnswer": "B",
+      "explanation": "Due to redundancy in the genetic code, multiple codons can code for the same amino acid. A mutation might change the codon but not the amino acid."
+    },
+    {
+      "id": 130,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Mutations",
+      "difficulty": "hard",
+      "question": "How can mutations be beneficial to a population?",
+      "choices": {
+        "A": "Mutations are always harmful",
+        "B": "They can create new variations that may be advantageous in certain environments",
+        "C": "They always increase fitness",
+        "D": "They prevent evolution"
+      },
+      "correctAnswer": "B",
+      "explanation": "While many mutations are neutral or harmful, some create beneficial variations. These can be selected for by natural selection, allowing populations to adapt."
+    },
+    {
+      "id": 131,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Natural Selection",
+      "difficulty": "easy",
+      "question": "Who is credited with developing the theory of natural selection?",
+      "choices": {
+        "A": "Gregor Mendel",
+        "B": "Charles Darwin",
+        "C": "Louis Pasteur",
+        "D": "James Watson"
+      },
+      "correctAnswer": "B",
+      "explanation": "Charles Darwin developed the theory of natural selection, published in \"On the Origin of Species\" in 1859. Alfred Russel Wallace independently developed similar ideas."
+    },
+    {
+      "id": 132,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Natural Selection",
+      "difficulty": "easy",
+      "question": "What is natural selection?",
+      "choices": {
+        "A": "Humans choosing which organisms to breed",
+        "B": "The process by which organisms with favorable traits survive and reproduce more",
+        "C": "Random changes in a population",
+        "D": "Organisms choosing their mates"
+      },
+      "correctAnswer": "B",
+      "explanation": "Natural selection is the process where organisms with traits better suited to their environment are more likely to survive and pass those traits to offspring."
+    },
+    {
+      "id": 133,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Natural Selection",
+      "difficulty": "medium",
+      "question": "What are the four main components of natural selection?",
+      "choices": {
+        "A": "Variation, inheritance, selection, time",
+        "B": "Mutation, migration, drift, selection",
+        "C": "Birth, growth, reproduction, death",
+        "D": "DNA, RNA, protein, cell"
+      },
+      "correctAnswer": "A",
+      "explanation": "Natural selection requires: (1) variation in traits, (2) heritability of those traits, (3) differential survival and reproduction, and (4) time for changes to accumulate."
+    },
+    {
+      "id": 134,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Natural Selection",
+      "difficulty": "easy",
+      "question": "What is fitness in evolutionary terms?",
+      "choices": {
+        "A": "How strong an organism is",
+        "B": "How fast an organism can run",
+        "C": "An organism's ability to survive and reproduce",
+        "D": "How long an organism lives"
+      },
+      "correctAnswer": "C",
+      "explanation": "Evolutionary fitness measures reproductive success—how well an organism passes its genes to the next generation, not physical strength or health."
+    },
+    {
+      "id": 135,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Natural Selection",
+      "difficulty": "medium",
+      "question": "Peppered moths in England changed from mostly light-colored to mostly dark-colored during the Industrial Revolution. This is an example of:",
+      "choices": {
+        "A": "Artificial selection",
+        "B": "Natural selection",
+        "C": "Genetic drift",
+        "D": "Gene flow"
+      },
+      "correctAnswer": "B",
+      "explanation": "As pollution darkened tree bark, dark moths were better camouflaged and survived predation better. This is directional natural selection in action."
+    },
+    {
+      "id": 136,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Natural Selection",
+      "difficulty": "medium",
+      "question": "What is the difference between natural selection and artificial selection?",
+      "choices": {
+        "A": "There is no difference",
+        "B": "Natural selection is caused by environmental pressures; artificial selection is caused by humans",
+        "C": "Artificial selection is faster",
+        "D": "Natural selection only affects wild animals"
+      },
+      "correctAnswer": "B",
+      "explanation": "Natural selection occurs through environmental pressures without human intervention. Artificial selection is when humans intentionally breed organisms for desired traits."
+    },
+    {
+      "id": 137,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Natural Selection",
+      "difficulty": "hard",
+      "question": "Which statement best explains why evolution cannot create \"perfect\" organisms?",
+      "choices": {
+        "A": "Evolution is random",
+        "B": "Evolution works with existing variation and is constrained by trade-offs and history",
+        "C": "Mutations are always harmful",
+        "D": "Natural selection stopped working"
+      },
+      "correctAnswer": "B",
+      "explanation": "Evolution is limited by available genetic variation, historical constraints, trade-offs between traits, and changing environments. Perfection isn't the goal—\"good enough\" is."
+    },
+    {
+      "id": 138,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Natural Selection",
+      "difficulty": "medium",
+      "question": "How does antibiotic resistance in bacteria demonstrate natural selection?",
+      "choices": {
+        "A": "Antibiotics cause bacteria to mutate",
+        "B": "Resistant bacteria survive and reproduce while non-resistant bacteria die",
+        "C": "Bacteria choose to become resistant",
+        "D": "Antibiotics make bacteria stronger"
+      },
+      "correctAnswer": "B",
+      "explanation": "Some bacteria have mutations providing resistance. When antibiotics kill non-resistant bacteria, resistant ones survive and reproduce, making the population more resistant."
+    },
+    {
+      "id": 139,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Natural Selection",
+      "difficulty": "hard",
+      "question": "What is directional selection?",
+      "choices": {
+        "A": "When intermediate phenotypes are favored",
+        "B": "When extreme phenotypes are favored",
+        "C": "When one extreme phenotype is favored, shifting the population in one direction",
+        "D": "When no selection occurs"
+      },
+      "correctAnswer": "C",
+      "explanation": "Directional selection favors one extreme of a trait distribution, shifting the population toward that extreme over time (e.g., larger body size being favored)."
+    },
+    {
+      "id": 140,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Natural Selection",
+      "difficulty": "hard",
+      "question": "What is stabilizing selection?",
+      "choices": {
+        "A": "When extreme phenotypes are favored",
+        "B": "When intermediate phenotypes are favored",
+        "C": "When the population doesn't change",
+        "D": "When new species form"
+      },
+      "correctAnswer": "B",
+      "explanation": "Stabilizing selection favors intermediate phenotypes and selects against extremes. Example: human birth weight—very small or very large babies have lower survival."
+    },
+    {
+      "id": 141,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Natural Selection",
+      "difficulty": "medium",
+      "question": "Why is genetic variation important for natural selection?",
+      "choices": {
+        "A": "It is not important",
+        "B": "Natural selection can only act on existing variation",
+        "C": "Variation makes organisms weaker",
+        "D": "Variation prevents evolution"
+      },
+      "correctAnswer": "B",
+      "explanation": "Natural selection needs variation to work with. Without genetic differences in a population, there's nothing for selection to favor or select against."
+    },
+    {
+      "id": 142,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Natural Selection",
+      "difficulty": "hard",
+      "question": "A population of lizards lives on islands. On islands with more predators, lizards run faster. This is best explained by:",
+      "choices": {
+        "A": "Lizards practicing to run faster",
+        "B": "Predators directly changing lizard genes",
+        "C": "Natural selection favoring faster lizards in high-predation environments",
+        "D": "Random chance"
+      },
+      "correctAnswer": "C",
+      "explanation": "Slower lizards are caught by predators and don't reproduce. Faster lizards survive and pass on genes for speed. Over generations, the population becomes faster."
+    },
+    {
+      "id": 143,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Adaptations",
+      "difficulty": "easy",
+      "question": "What is an adaptation?",
+      "choices": {
+        "A": "A learned behavior",
+        "B": "A trait that helps an organism survive and reproduce in its environment",
+        "C": "Any change in an organism",
+        "D": "A type of mutation"
+      },
+      "correctAnswer": "B",
+      "explanation": "An adaptation is an inherited trait that increases an organism's fitness (survival and reproduction) in its particular environment."
+    },
+    {
+      "id": 144,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Adaptations",
+      "difficulty": "easy",
+      "question": "The long neck of a giraffe is an example of what type of adaptation?",
+      "choices": {
+        "A": "Behavioral adaptation",
+        "B": "Structural (physical) adaptation",
+        "C": "Physiological adaptation",
+        "D": "Not an adaptation"
+      },
+      "correctAnswer": "B",
+      "explanation": "The giraffe's long neck is a structural (physical) adaptation that allows it to reach food that other animals cannot access."
+    },
+    {
+      "id": 145,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Adaptations",
+      "difficulty": "medium",
+      "question": "Migration in birds is an example of what type of adaptation?",
+      "choices": {
+        "A": "Structural adaptation",
+        "B": "Behavioral adaptation",
+        "C": "Physiological adaptation",
+        "D": "Genetic adaptation"
+      },
+      "correctAnswer": "B",
+      "explanation": "Migration is a behavioral adaptation—an inherited behavior that helps birds survive by moving to areas with better climate and food availability seasonally."
+    },
+    {
+      "id": 146,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Adaptations",
+      "difficulty": "medium",
+      "question": "What is camouflage?",
+      "choices": {
+        "A": "A type of mutation",
+        "B": "An adaptation that allows an organism to blend in with its environment",
+        "C": "A disease affecting skin color",
+        "D": "A type of behavior"
+      },
+      "correctAnswer": "B",
+      "explanation": "Camouflage is an adaptation where an organism's coloring or pattern helps it blend with its surroundings, providing protection from predators or helping it ambush prey."
+    },
+    {
+      "id": 147,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Adaptations",
+      "difficulty": "hard",
+      "question": "What is mimicry?",
+      "choices": {
+        "A": "An organism changing its behavior",
+        "B": "When one species evolves to resemble another species",
+        "C": "An organism hiding in its environment",
+        "D": "A type of learning"
+      },
+      "correctAnswer": "B",
+      "explanation": "Mimicry is when one species evolves to resemble another (often harmful) species to gain protection. Example: harmless king snakes resemble venomous coral snakes."
+    },
+    {
+      "id": 148,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Adaptations",
+      "difficulty": "medium",
+      "question": "Why don't organisms have adaptations for all possible environments?",
+      "choices": {
+        "A": "Evolution isn't real",
+        "B": "Adaptations involve trade-offs and are specific to particular environments",
+        "C": "All organisms are perfectly adapted",
+        "D": "Adaptations happen immediately"
+      },
+      "correctAnswer": "B",
+      "explanation": "Adaptations are specific to particular environments and involve trade-offs. A trait helpful in one environment may be harmful in another. You can't optimize for everything."
+    },
+    {
+      "id": 149,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Adaptations",
+      "difficulty": "hard",
+      "question": "How might a species become poorly adapted to its environment?",
+      "choices": {
+        "A": "Through natural selection",
+        "B": "If the environment changes faster than the species can adapt",
+        "C": "By having too many mutations",
+        "D": "Species are always well-adapted"
+      },
+      "correctAnswer": "B",
+      "explanation": "If environmental conditions change rapidly, adaptations that were once beneficial may become harmful. Species may not have time to evolve new adaptations."
+    },
+    {
+      "id": 150,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Adaptations",
+      "difficulty": "easy",
+      "question": "A cactus has thick stems that store water. This is an adaptation to what type of environment?",
+      "choices": {
+        "A": "Rainforest",
+        "B": "Ocean",
+        "C": "Desert",
+        "D": "Arctic"
+      },
+      "correctAnswer": "C",
+      "explanation": "Water storage is an adaptation to dry, desert environments where water is scarce. The cactus can survive long periods without rain."
+    },
+    {
+      "id": 151,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Evidence",
+      "difficulty": "easy",
+      "question": "What are fossils?",
+      "choices": {
+        "A": "Living organisms",
+        "B": "Preserved remains or traces of ancient organisms",
+        "C": "Types of rocks",
+        "D": "Modern bones"
+      },
+      "correctAnswer": "B",
+      "explanation": "Fossils are preserved remains (bones, shells) or traces (footprints, burrows) of organisms that lived in the past, providing direct evidence of past life."
+    },
+    {
+      "id": 152,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Evidence",
+      "difficulty": "medium",
+      "question": "What does the fossil record show about life on Earth?",
+      "choices": {
+        "A": "Life has not changed over time",
+        "B": "Life has changed over time and species have gone extinct",
+        "C": "All species appeared at the same time",
+        "D": "Evolution is not occurring"
+      },
+      "correctAnswer": "B",
+      "explanation": "The fossil record shows that life has changed dramatically over billions of years, with species appearing, changing, and going extinct over geological time."
+    },
+    {
+      "id": 153,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Evidence",
+      "difficulty": "medium",
+      "question": "What are homologous structures?",
+      "choices": {
+        "A": "Structures with different embryological origins but similar function",
+        "B": "Structures with the same embryological origin but possibly different functions",
+        "C": "Identical structures in all organisms",
+        "D": "Structures that serve no function"
+      },
+      "correctAnswer": "B",
+      "explanation": "Homologous structures share a common evolutionary origin but may have different functions (e.g., human arm, whale flipper, bat wing all have similar bone structure)."
+    },
+    {
+      "id": 154,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Evidence",
+      "difficulty": "medium",
+      "question": "The human arm, whale flipper, and bat wing have similar bone structures. This suggests:",
+      "choices": {
+        "A": "They were designed for the same purpose",
+        "B": "They evolved from a common ancestor",
+        "C": "They are not related",
+        "D": "They perform identical functions"
+      },
+      "correctAnswer": "B",
+      "explanation": "Similar bone structure despite different functions suggests these limbs were inherited from a common ancestor and modified for different purposes—evidence of common ancestry."
+    },
+    {
+      "id": 155,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Evidence",
+      "difficulty": "hard",
+      "question": "What are analogous structures?",
+      "choices": {
+        "A": "Structures with similar function but different evolutionary origins",
+        "B": "Structures with the same evolutionary origin",
+        "C": "Structures found only in fossils",
+        "D": "Structures that are identical"
+      },
+      "correctAnswer": "A",
+      "explanation": "Analogous structures have similar functions but evolved independently (e.g., bird wings and insect wings both enable flight but evolved separately)."
+    },
+    {
+      "id": 156,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Evidence",
+      "difficulty": "easy",
+      "question": "What are vestigial structures?",
+      "choices": {
+        "A": "Newly evolved structures",
+        "B": "Reduced or functionless structures that were useful in ancestors",
+        "C": "Structures that are still growing",
+        "D": "The most important structures in an organism"
+      },
+      "correctAnswer": "B",
+      "explanation": "Vestigial structures are remnants of features that were functional in ancestors but are reduced or non-functional now (e.g., human appendix, whale hip bones)."
+    },
+    {
+      "id": 157,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Evidence",
+      "difficulty": "medium",
+      "question": "How does DNA evidence support evolution?",
+      "choices": {
+        "A": "All organisms have completely different DNA",
+        "B": "Organisms with similar DNA sequences are more closely related",
+        "C": "DNA never changes",
+        "D": "DNA cannot be compared between species"
+      },
+      "correctAnswer": "B",
+      "explanation": "DNA comparisons show that organisms share genetic sequences. The more similar the DNA, the more recently they shared a common ancestor."
+    },
+    {
+      "id": 158,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Evidence",
+      "difficulty": "hard",
+      "question": "Humans and chimpanzees share about 98% of their DNA. What does this suggest?",
+      "choices": {
+        "A": "Humans evolved from modern chimpanzees",
+        "B": "Humans and chimpanzees share a recent common ancestor",
+        "C": "DNA comparison is unreliable",
+        "D": "Chimpanzees evolved from humans"
+      },
+      "correctAnswer": "B",
+      "explanation": "High DNA similarity indicates recent common ancestry. Humans didn't evolve from chimps—both evolved from a shared ancestor about 6-7 million years ago."
+    },
+    {
+      "id": 159,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Evidence",
+      "difficulty": "medium",
+      "question": "What do similar embryos across different vertebrate species suggest?",
+      "choices": {
+        "A": "They develop in similar environments",
+        "B": "They share common ancestry",
+        "C": "They will look identical as adults",
+        "D": "They are the same species"
+      },
+      "correctAnswer": "B",
+      "explanation": "Similar embryonic development across vertebrates (fish, birds, mammals) suggests they inherited developmental patterns from a common ancestor."
+    },
+    {
+      "id": 160,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Evidence",
+      "difficulty": "hard",
+      "question": "What is biogeography and how does it support evolution?",
+      "choices": {
+        "A": "The study of rock formations",
+        "B": "The study of geographic distribution of species, showing evolution in isolation",
+        "C": "The study of DNA",
+        "D": "The study of fossils only"
+      },
+      "correctAnswer": "B",
+      "explanation": "Biogeography studies where species live. Similar species on isolated islands (like Darwin's finches) show how species evolve and diversify when separated."
+    },
+    {
+      "id": 161,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Evidence",
+      "difficulty": "easy",
+      "question": "Why do scientists consider evolution a scientific theory?",
+      "choices": {
+        "A": "It's just a guess",
+        "B": "It's well-supported by extensive evidence from multiple fields",
+        "C": "It cannot be tested",
+        "D": "It's a religious belief"
+      },
+      "correctAnswer": "B",
+      "explanation": "In science, \"theory\" means a well-tested explanation supported by extensive evidence. Evolution is supported by fossils, DNA, anatomy, embryology, and more."
+    },
+    {
+      "id": 162,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Evidence",
+      "difficulty": "hard",
+      "question": "How do transitional fossils support evolution?",
+      "choices": {
+        "A": "They show organisms that never changed",
+        "B": "They show intermediate forms between ancestral and descendant groups",
+        "C": "They disprove evolution",
+        "D": "They are fake fossils"
+      },
+      "correctAnswer": "B",
+      "explanation": "Transitional fossils (like Tiktaalik, a fish-tetrapod transition) show intermediate characteristics, documenting evolutionary transitions between major groups."
+    },
+    {
+      "id": 163,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Speciation",
+      "difficulty": "easy",
+      "question": "What is a species?",
+      "choices": {
+        "A": "Any group of similar-looking organisms",
+        "B": "A group of organisms that can interbreed and produce fertile offspring",
+        "C": "All organisms in an ecosystem",
+        "D": "Organisms that live in the same area"
+      },
+      "correctAnswer": "B",
+      "explanation": "A species is defined as a group of organisms that can mate with each other and produce viable, fertile offspring under natural conditions."
+    },
+    {
+      "id": 164,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Speciation",
+      "difficulty": "medium",
+      "question": "What is speciation?",
+      "choices": {
+        "A": "The extinction of a species",
+        "B": "The formation of new species",
+        "C": "Migration of a species",
+        "D": "Growth of a population"
+      },
+      "correctAnswer": "B",
+      "explanation": "Speciation is the evolutionary process by which new species arise from existing species, typically through reproductive isolation and divergent evolution."
+    },
+    {
+      "id": 165,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Speciation",
+      "difficulty": "medium",
+      "question": "What is reproductive isolation?",
+      "choices": {
+        "A": "When organisms refuse to mate",
+        "B": "When populations cannot successfully interbreed",
+        "C": "When organisms live in the same area",
+        "D": "When organisms are endangered"
+      },
+      "correctAnswer": "B",
+      "explanation": "Reproductive isolation occurs when barriers prevent populations from interbreeding successfully, allowing them to evolve independently and potentially become separate species."
+    },
+    {
+      "id": 166,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Speciation",
+      "difficulty": "medium",
+      "question": "What is allopatric speciation?",
+      "choices": {
+        "A": "Speciation without geographic separation",
+        "B": "Speciation due to geographic separation",
+        "C": "Speciation in the same location",
+        "D": "Speciation in water"
+      },
+      "correctAnswer": "B",
+      "explanation": "Allopatric speciation occurs when a population is divided by a geographic barrier (mountain, river, ocean), preventing gene flow and allowing populations to diverge."
+    },
+    {
+      "id": 167,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Speciation",
+      "difficulty": "hard",
+      "question": "What is sympatric speciation?",
+      "choices": {
+        "A": "Speciation due to geographic separation",
+        "B": "Speciation that occurs in the same geographic area without physical barriers",
+        "C": "Speciation in different continents",
+        "D": "Extinction of a species"
+      },
+      "correctAnswer": "B",
+      "explanation": "Sympatric speciation occurs when new species evolve from a single ancestral species in the same geographic area, often through polyploidy or ecological differentiation."
+    },
+    {
+      "id": 168,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Speciation",
+      "difficulty": "hard",
+      "question": "How did Darwin's finches demonstrate speciation?",
+      "choices": {
+        "A": "They all look identical",
+        "B": "Different islands led to different beak adaptations for different food sources",
+        "C": "They cannot interbreed",
+        "D": "They were brought by humans"
+      },
+      "correctAnswer": "B",
+      "explanation": "Finches on different Galápagos islands evolved different beak shapes suited to available food sources, demonstrating adaptive radiation and speciation."
+    },
+    {
+      "id": 169,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Speciation",
+      "difficulty": "medium",
+      "question": "What is a prezygotic barrier?",
+      "choices": {
+        "A": "A barrier that prevents fertilization",
+        "B": "A barrier that occurs after fertilization",
+        "C": "A physical mountain or river",
+        "D": "A type of mutation"
+      },
+      "correctAnswer": "A",
+      "explanation": "Prezygotic barriers prevent mating or fertilization (different mating times, behaviors, or incompatible anatomy). They act before a zygote can form."
+    },
+    {
+      "id": 170,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Speciation",
+      "difficulty": "hard",
+      "question": "What is adaptive radiation?",
+      "choices": {
+        "A": "Exposure to radiation causing mutations",
+        "B": "Rapid evolution of many species from a common ancestor filling different niches",
+        "C": "Slow extinction of species",
+        "D": "Migration to new areas"
+      },
+      "correctAnswer": "B",
+      "explanation": "Adaptive radiation is the rapid diversification of a single ancestral species into many species adapted to different ecological niches (e.g., Darwin's finches, Hawaiian honeycreepers)."
+    },
+    {
+      "id": 171,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Carbon Cycle",
+      "difficulty": "easy",
+      "question": "Where is most of Earth's carbon stored?",
+      "choices": {
+        "A": "In the atmosphere",
+        "B": "In living organisms",
+        "C": "In rocks, sediments, and oceans",
+        "D": "In fossil fuels"
+      },
+      "correctAnswer": "C",
+      "explanation": "The largest carbon reservoirs are rocks, sediments, and the ocean. The atmosphere and living organisms contain a much smaller fraction of Earth's carbon."
+    },
+    {
+      "id": 172,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Carbon Cycle",
+      "difficulty": "easy",
+      "question": "How do plants remove carbon from the atmosphere?",
+      "choices": {
+        "A": "Respiration",
+        "B": "Photosynthesis",
+        "C": "Decomposition",
+        "D": "Combustion"
+      },
+      "correctAnswer": "B",
+      "explanation": "Through photosynthesis, plants absorb CO2 from the atmosphere and convert it into organic carbon compounds (glucose), storing carbon in their tissues."
+    },
+    {
+      "id": 173,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Carbon Cycle",
+      "difficulty": "medium",
+      "question": "How do fossil fuels release carbon that was stored millions of years ago?",
+      "choices": {
+        "A": "Photosynthesis",
+        "B": "Combustion (burning)",
+        "C": "Absorption",
+        "D": "Condensation"
+      },
+      "correctAnswer": "B",
+      "explanation": "When fossil fuels (coal, oil, gas) are burned, carbon that was locked away in ancient organisms is released as CO2 back into the atmosphere."
+    },
+    {
+      "id": 174,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Carbon Cycle",
+      "difficulty": "medium",
+      "question": "What role do decomposers play in the carbon cycle?",
+      "choices": {
+        "A": "They remove CO2 from the atmosphere",
+        "B": "They break down dead organisms and release carbon back into the environment",
+        "C": "They store carbon permanently",
+        "D": "They have no role in the carbon cycle"
+      },
+      "correctAnswer": "B",
+      "explanation": "Decomposers break down dead organic matter, releasing carbon back into the soil and atmosphere through respiration, recycling carbon through the ecosystem."
+    },
+    {
+      "id": 175,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Carbon Cycle",
+      "difficulty": "hard",
+      "question": "How does ocean acidification affect the carbon cycle?",
+      "choices": {
+        "A": "It has no effect",
+        "B": "The ocean absorbs less CO2",
+        "C": "Absorbed CO2 forms carbonic acid, lowering ocean pH",
+        "D": "It increases photosynthesis in the ocean"
+      },
+      "correctAnswer": "C",
+      "explanation": "When oceans absorb excess atmospheric CO2, it reacts with water to form carbonic acid, lowering pH. This affects organisms that build calcium carbonate shells."
+    },
+    {
+      "id": 176,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Carbon Cycle",
+      "difficulty": "medium",
+      "question": "What is a carbon sink?",
+      "choices": {
+        "A": "Something that releases carbon",
+        "B": "Something that absorbs and stores more carbon than it releases",
+        "C": "A type of fossil fuel",
+        "D": "Carbon that is destroyed"
+      },
+      "correctAnswer": "B",
+      "explanation": "Carbon sinks absorb more carbon than they release. Examples include forests (growing trees absorb CO2) and oceans (dissolve CO2)."
+    },
+    {
+      "id": 177,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Carbon Cycle",
+      "difficulty": "hard",
+      "question": "How has human activity affected the carbon cycle?",
+      "choices": {
+        "A": "Humans have not affected the carbon cycle",
+        "B": "Humans have added carbon to the atmosphere faster than natural processes can remove it",
+        "C": "Humans have removed carbon from the atmosphere",
+        "D": "Humans have doubled photosynthesis rates"
+      },
+      "correctAnswer": "B",
+      "explanation": "Burning fossil fuels and deforestation release carbon faster than photosynthesis and ocean absorption can remove it, increasing atmospheric CO2 levels."
+    },
+    {
+      "id": 178,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Carbon Cycle",
+      "difficulty": "easy",
+      "question": "Which of the following is NOT a way carbon enters the atmosphere?",
+      "choices": {
+        "A": "Cellular respiration",
+        "B": "Burning fossil fuels",
+        "C": "Photosynthesis",
+        "D": "Volcanic eruptions"
+      },
+      "correctAnswer": "C",
+      "explanation": "Photosynthesis removes CO2 from the atmosphere. Respiration, combustion, decomposition, and volcanic activity all release CO2 into the atmosphere."
+    },
+    {
+      "id": 179,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Climate Change",
+      "difficulty": "easy",
+      "question": "What is the greenhouse effect?",
+      "choices": {
+        "A": "Plants growing in greenhouses",
+        "B": "Gases in the atmosphere trapping heat from the Sun",
+        "C": "The ozone layer blocking UV rays",
+        "D": "Clouds blocking sunlight"
+      },
+      "correctAnswer": "B",
+      "explanation": "The greenhouse effect is when atmospheric gases (CO2, methane, water vapor) trap heat energy from the Sun, warming Earth's surface."
+    },
+    {
+      "id": 180,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Climate Change",
+      "difficulty": "easy",
+      "question": "Which of these is a greenhouse gas?",
+      "choices": {
+        "A": "Oxygen",
+        "B": "Nitrogen",
+        "C": "Carbon dioxide",
+        "D": "Argon"
+      },
+      "correctAnswer": "C",
+      "explanation": "Carbon dioxide (CO2) is a major greenhouse gas. Other greenhouse gases include methane, water vapor, and nitrous oxide. O2 and N2 are not greenhouse gases."
+    },
+    {
+      "id": 181,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Climate Change",
+      "difficulty": "medium",
+      "question": "What is the main human activity contributing to increased atmospheric CO2?",
+      "choices": {
+        "A": "Farming",
+        "B": "Burning fossil fuels",
+        "C": "Building dams",
+        "D": "Fishing"
+      },
+      "correctAnswer": "B",
+      "explanation": "Burning fossil fuels (coal, oil, natural gas) for energy releases CO2 that was stored underground for millions of years, significantly increasing atmospheric CO2."
+    },
+    {
+      "id": 182,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Climate Change",
+      "difficulty": "medium",
+      "question": "How has global temperature changed over the past century?",
+      "choices": {
+        "A": "It has decreased significantly",
+        "B": "It has increased by about 1°C (1.8°F)",
+        "C": "It has stayed exactly the same",
+        "D": "It has increased by 10°C"
+      },
+      "correctAnswer": "B",
+      "explanation": "Global average temperature has increased by approximately 1°C since pre-industrial times, with most warming occurring in recent decades."
+    },
+    {
+      "id": 183,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Climate Change",
+      "difficulty": "hard",
+      "question": "Why does a small increase in global temperature have large effects?",
+      "choices": {
+        "A": "It doesn't have large effects",
+        "B": "Small temperature changes affect weather patterns, ice sheets, and ecosystems",
+        "C": "Temperature and climate are unrelated",
+        "D": "Only large temperature changes matter"
+      },
+      "correctAnswer": "B",
+      "explanation": "Earth's systems are sensitive. Even 1-2°C changes affect ocean currents, ice sheets, weather patterns, sea levels, and ecosystems. Effects compound over time."
+    },
+    {
+      "id": 184,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Climate Change",
+      "difficulty": "medium",
+      "question": "What is happening to sea levels due to climate change?",
+      "choices": {
+        "A": "They are falling",
+        "B": "They are rising due to thermal expansion and melting ice",
+        "C": "They are staying the same",
+        "D": "They are rising only in some oceans"
+      },
+      "correctAnswer": "B",
+      "explanation": "Sea levels are rising because warming oceans expand (thermal expansion) and melting glaciers and ice sheets add water to the ocean."
+    },
+    {
+      "id": 185,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Climate Change",
+      "difficulty": "easy",
+      "question": "What is the difference between weather and climate?",
+      "choices": {
+        "A": "They are the same thing",
+        "B": "Weather is short-term conditions; climate is long-term patterns",
+        "C": "Climate is only temperature",
+        "D": "Weather refers to climate in the past"
+      },
+      "correctAnswer": "B",
+      "explanation": "Weather is daily atmospheric conditions (today's rain). Climate is the average weather patterns over long periods (decades) in a region."
+    },
+    {
+      "id": 186,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Climate Change",
+      "difficulty": "hard",
+      "question": "How does melting Arctic ice create a feedback loop?",
+      "choices": {
+        "A": "It doesn't affect climate",
+        "B": "Less ice means less reflection of sunlight, causing more warming",
+        "C": "Melting ice cools the planet",
+        "D": "Arctic ice reflects heat back to space"
+      },
+      "correctAnswer": "B",
+      "explanation": "Ice reflects sunlight (high albedo). When ice melts, darker ocean water absorbs more heat, causing more warming, which melts more ice—a positive feedback loop."
+    },
+    {
+      "id": 187,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Climate Change",
+      "difficulty": "medium",
+      "question": "How do scientists know about Earth's past climate?",
+      "choices": {
+        "A": "Written records from millions of years ago",
+        "B": "Ice cores, tree rings, and sediment records",
+        "C": "They cannot know past climate",
+        "D": "Satellite data from the past"
+      },
+      "correctAnswer": "B",
+      "explanation": "Scientists analyze ice cores (trapped air bubbles), tree rings (growth patterns), and ocean sediments to reconstruct past climate conditions."
+    },
+    {
+      "id": 188,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Climate Change",
+      "difficulty": "hard",
+      "question": "What evidence shows that current warming is primarily caused by humans?",
+      "choices": {
+        "A": "There is no evidence",
+        "B": "Rate of change, isotope signatures, and correlation with human emissions",
+        "C": "The Sun is getting hotter",
+        "D": "Natural cycles explain all warming"
+      },
+      "correctAnswer": "B",
+      "explanation": "Multiple lines of evidence: warming matches human emissions, carbon isotopes show fossil fuel origin, warming pattern matches greenhouse effect, and natural factors cannot explain current trends."
+    },
+    {
+      "id": 189,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Feedback Loops",
+      "difficulty": "medium",
+      "question": "What is a positive feedback loop in climate?",
+      "choices": {
+        "A": "A good outcome for the environment",
+        "B": "A process that amplifies the original change",
+        "C": "A process that stabilizes the climate",
+        "D": "Feedback from scientists"
+      },
+      "correctAnswer": "B",
+      "explanation": "In climate science, \"positive\" doesn't mean good—it means amplifying. Positive feedback makes the initial change larger (e.g., warming → ice melts → more warming)."
+    },
+    {
+      "id": 190,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Feedback Loops",
+      "difficulty": "medium",
+      "question": "What is a negative feedback loop?",
+      "choices": {
+        "A": "A bad outcome",
+        "B": "A process that reduces or reverses the original change",
+        "C": "A process that speeds up climate change",
+        "D": "Criticism of climate science"
+      },
+      "correctAnswer": "B",
+      "explanation": "Negative feedback stabilizes systems by counteracting changes. Example: increased CO2 → more plant growth → more CO2 absorbed → reduces CO2 increase."
+    },
+    {
+      "id": 191,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Feedback Loops",
+      "difficulty": "hard",
+      "question": "How does melting permafrost create a positive feedback loop?",
+      "choices": {
+        "A": "Permafrost absorbs CO2",
+        "B": "Melting releases trapped methane and CO2, causing more warming",
+        "C": "Permafrost reflects sunlight",
+        "D": "It creates a negative feedback loop"
+      },
+      "correctAnswer": "B",
+      "explanation": "Permafrost contains frozen organic matter. When it thaws, decomposition releases methane and CO2, increasing greenhouse gases and warming, which thaws more permafrost."
+    },
+    {
+      "id": 192,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Feedback Loops",
+      "difficulty": "medium",
+      "question": "The water vapor feedback is a positive feedback. Why?",
+      "choices": {
+        "A": "Water cools the atmosphere",
+        "B": "Warming increases evaporation, and water vapor is a greenhouse gas",
+        "C": "Water vapor blocks sunlight",
+        "D": "Rain removes CO2 from the air"
+      },
+      "correctAnswer": "B",
+      "explanation": "Warmer air holds more water vapor. Water vapor is a greenhouse gas, so more of it causes more warming, which allows more water vapor—positive feedback."
+    },
+    {
+      "id": 193,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Feedback Loops",
+      "difficulty": "hard",
+      "question": "Why are scientists concerned about \"tipping points\" in climate?",
+      "choices": {
+        "A": "They are not concerned",
+        "B": "Tipping points could trigger irreversible changes through positive feedback",
+        "C": "Tipping points always stabilize climate",
+        "D": "Tipping points only affect local weather"
+      },
+      "correctAnswer": "B",
+      "explanation": "Tipping points are thresholds where positive feedbacks become self-sustaining and irreversible, potentially causing rapid, dramatic changes (e.g., ice sheet collapse)."
+    },
+    {
+      "id": 194,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Feedback Loops",
+      "difficulty": "easy",
+      "question": "Clouds can create both positive and negative feedback. How?",
+      "choices": {
+        "A": "Clouds have no effect on climate",
+        "B": "Clouds can reflect sunlight (cooling) but also trap heat (warming)",
+        "C": "Clouds only cool the Earth",
+        "D": "Clouds only warm the Earth"
+      },
+      "correctAnswer": "B",
+      "explanation": "Clouds reflect incoming sunlight (cooling effect) but also trap outgoing heat (warming effect). The net effect depends on cloud type, altitude, and location."
+    },
+    {
+      "id": 195,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Influence",
+      "difficulty": "easy",
+      "question": "What is a carbon footprint?",
+      "choices": {
+        "A": "The size of your feet",
+        "B": "The total greenhouse gas emissions caused by an individual, event, or product",
+        "C": "Footprints left in coal mines",
+        "D": "Carbon deposits in soil"
+      },
+      "correctAnswer": "B",
+      "explanation": "A carbon footprint measures the total greenhouse gas emissions (in CO2 equivalents) associated with a person's activities or a product's life cycle."
+    },
+    {
+      "id": 196,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Influence",
+      "difficulty": "medium",
+      "question": "How does deforestation contribute to climate change?",
+      "choices": {
+        "A": "It has no effect",
+        "B": "It removes trees that absorb CO2 and releases stored carbon",
+        "C": "It increases oxygen levels",
+        "D": "It cools the planet"
+      },
+      "correctAnswer": "B",
+      "explanation": "Cutting forests removes carbon sinks (trees that absorb CO2). Burning or decomposing the wood releases the stored carbon. Double impact on atmospheric CO2."
+    },
+    {
+      "id": 197,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Influence",
+      "difficulty": "medium",
+      "question": "What are renewable energy sources?",
+      "choices": {
+        "A": "Coal and oil",
+        "B": "Energy sources that are naturally replenished (solar, wind, hydro)",
+        "C": "Nuclear energy only",
+        "D": "Any cheap energy source"
+      },
+      "correctAnswer": "B",
+      "explanation": "Renewable energy comes from sources that are naturally replenished on human timescales: solar, wind, hydroelectric, geothermal, and biomass."
+    },
+    {
+      "id": 198,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Influence",
+      "difficulty": "hard",
+      "question": "Why is reducing meat consumption considered a climate action?",
+      "choices": {
+        "A": "Meat has no climate impact",
+        "B": "Livestock produce methane and require significant land and resources",
+        "C": "Plants cause more emissions than animals",
+        "D": "Meat contains carbon dioxide"
+      },
+      "correctAnswer": "B",
+      "explanation": "Livestock (especially cattle) produce methane (potent greenhouse gas), require large land areas (often from deforestation), and have higher carbon footprints than plant foods."
+    },
+    {
+      "id": 199,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Influence",
+      "difficulty": "medium",
+      "question": "What is the Paris Agreement?",
+      "choices": {
+        "A": "A trade agreement between Paris and other cities",
+        "B": "An international agreement to limit global warming to 1.5-2°C",
+        "C": "A law banning fossil fuels",
+        "D": "A scientific journal about climate"
+      },
+      "correctAnswer": "B",
+      "explanation": "The Paris Agreement (2015) is an international treaty where countries committed to limiting global temperature increase to well below 2°C, aiming for 1.5°C."
+    },
+    {
+      "id": 200,
+      "unit": 1,
+      "unitName": "Ecology",
+      "topic": "Human Influence",
+      "difficulty": "hard",
+      "question": "What is carbon sequestration?",
+      "choices": {
+        "A": "Releasing carbon into the atmosphere",
+        "B": "Capturing and storing carbon to prevent it from entering the atmosphere",
+        "C": "Burning carbon-based fuels",
+        "D": "Measuring carbon emissions"
+      },
+      "correctAnswer": "B",
+      "explanation": "Carbon sequestration involves capturing CO2 and storing it long-term in plants, soils, underground geological formations, or other reservoirs to reduce atmospheric levels."
+    }
+  ]
+}
